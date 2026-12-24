@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A_Asset_Acct tablosu: Varlığın muhasebe ayarları | iDempiere</title>
+<meta name="description" content="iDempiere A_Asset_Acct tablosu: Varlığın muhasebe ayarları. 17 alanın Türkçe açıklaması ve tipi: A_Asset_Acct_ID, A_Accumdepreciation_Acct, A_Asset_Acct, A_Asset_ID, A_Depreciation_Acct, A_Depreciation_Conv_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/A_Asset_Acct.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/A_Asset_Acct.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Acct.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "A_Asset_Acct", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/A_Asset_Acct.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m11">Duran Varlık</a></nav>
+<h1><code>A_Asset_Acct</code> tablosu</h1>
+<p>Varlığın muhasebe ayarları. iDempiere veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>A_Asset_Acct_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>A_Asset_Acct_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Accumdepreciation_Acct</code></td><td>Birikmiş amortisman hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Acct</code></td><td>Varlık hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td>Duran varlık</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Depreciation_Acct</code></td><td>Amortisman gideri hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Depreciation_Conv_ID</code></td><td>Amortisman başlangıç kuralı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Depreciation_ID</code></td><td>Amortisman yöntemi</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Depreciation_Method_ID</code></td><td>Amortisman hesaplama yöntemi</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Depreciation_Table_Header_ID</code></td><td>Amortisman tablosu</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Disposal_Gain_Acct</code></td><td>Varlık çıkış kârı hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Disposal_Loss_Acct</code></td><td>Varlık çıkış zararı hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Disposal_Revenue_Acct</code></td><td>Varlık çıkış geliri hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Salvage_Value</code></td><td>Hurda değeri</td><td>numeric</td></tr>
+<tr><td><code>A_Split_Percent</code></td><td>Bölme yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Muhasebe şeması</td><td>numeric (10)</td></tr>
+<tr><td><code>PostingType</code></td><td>Kayıt türü (<code>A</code> gerçekleşen, <code>B</code> bütçe, <code>E</code> taahhüt, <code>R</code> rezervasyon, <code>S</code> istatistik)</td><td>varchar</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Geçerlilik başlangıcı</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>A_Accumdepreciation_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>C_ValidCombination_ID ile eşleşir</td></tr>
+<tr><td><code>A_Asset_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>C_ValidCombination_ID ile eşleşir</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>A_Asset_ID ile eşleşir</td></tr>
+<tr><td><code>A_Depreciation_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>C_ValidCombination_ID ile eşleşir</td></tr>
+<tr><td><code>A_Depreciation_Conv_ID</code></td><td><a href="A_Depreciation_Convention.html"><code>A_Depreciation_Convention</code></a></td><td>A_Depreciation_Convention_ID ile eşleşir</td></tr>
+<tr><td><code>A_Depreciation_ID</code></td><td><a href="A_Depreciation.html"><code>A_Depreciation</code></a></td><td>A_Depreciation_ID ile eşleşir</td></tr>
+<tr><td><code>A_Depreciation_Method_ID</code></td><td><a href="A_Depreciation_Method.html"><code>A_Depreciation_Method</code></a></td><td>A_Depreciation_Method_ID ile eşleşir</td></tr>
+<tr><td><code>A_Depreciation_Table_Header_ID</code></td><td><a href="A_Depreciation_Table_Header.html"><code>A_Depreciation_Table_Header</code></a></td><td>A_Depreciation_Table_Header_ID ile eşleşir</td></tr>
+<tr><td><code>A_Disposal_Gain_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>C_ValidCombination_ID ile eşleşir</td></tr>
+<tr><td><code>A_Disposal_Loss_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>C_ValidCombination_ID ile eşleşir</td></tr>
+<tr><td><code>A_Disposal_Revenue_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>C_ValidCombination_ID ile eşleşir</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>C_AcctSchema_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="A_Asset_Change.html"><code>A_Asset_Change</code></a>, <a href="A_Asset_Transfer.html"><code>A_Asset_Transfer</code></a>, <a href="A_Asset_Split.html"><code>A_Asset_Split</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/12-varlik.md#a_asset_acct">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/A_Asset_Acct.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

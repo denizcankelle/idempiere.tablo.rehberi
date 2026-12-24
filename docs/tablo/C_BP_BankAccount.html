@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_BP_BankAccount tablosu: Cari banka hesapları | iDempiere</title>
+<meta name="description" content="iDempiere C_BP_BankAccount tablosu: Cari banka hesapları. 22 alanın Türkçe açıklaması ve tipi: C_BP_BankAccount_ID, AD_User_ID, A_City, A_Country, A_EMail, A_Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BP_BankAccount.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BP_BankAccount.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BP_BankAccount.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_BP_BankAccount", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BP_BankAccount.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari ve Adres</a></nav>
+<h1><code>C_BP_BankAccount</code> tablosu</h1>
+<p>Cari banka hesapları. iDempiere veritabanında, Cari ve Adres modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>C_BP_BankAccount_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>C_BP_BankAccount_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>Kullanıcı veya ilgili kişi</td><td>numeric (10)</td></tr>
+<tr><td><code>A_City</code></td><td>Hesap sahibinin şehri</td><td>varchar</td></tr>
+<tr><td><code>A_Country</code></td><td>Hesap sahibinin ülkesi</td><td>varchar</td></tr>
+<tr><td><code>A_EMail</code></td><td>Hesap sahibinin e-postası</td><td>varchar</td></tr>
+<tr><td><code>A_Name</code></td><td>Hesap sahibinin adı</td><td>varchar</td></tr>
+<tr><td><code>A_State</code></td><td>Hesap sahibinin bölgesi</td><td>varchar</td></tr>
+<tr><td><code>A_Street</code></td><td>Hesap sahibinin adresi</td><td>varchar</td></tr>
+<tr><td><code>A_Zip</code></td><td>Hesap sahibinin posta kodu</td><td>varchar</td></tr>
+<tr><td><code>AccountNo</code></td><td>Hesap numarası</td><td>varchar</td></tr>
+<tr><td><code>BPBankAcctUse</code></td><td>Hesap kullanımı (<code>B</code> ikisi, <code>D</code> otomatik tahsilat, <code>N</code> yok, <code>T</code> havale)</td><td>varchar</td></tr>
+<tr><td><code>BankAccountType</code></td><td>Banka hesabı türü (<code>B</code> nakit, <code>C</code> vadesiz, <code>D</code> kart, <code>S</code> vadeli)</td><td>varchar</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Bank_ID</code></td><td>Banka</td><td>numeric (10)</td></tr>
+<tr><td><code>C_PaymentProcessor_ID</code></td><td>Ödeme sağlayıcısı</td><td>numeric (10)</td></tr>
+<tr><td><code>CreditCardExpMM</code></td><td>Kartın son kullanma ayı</td><td>numeric (10)</td></tr>
+<tr><td><code>CreditCardExpYY</code></td><td>Kartın son kullanma yılı</td><td>numeric (10)</td></tr>
+<tr><td><code>CreditCardNumber</code></td><td>Numara</td><td>varchar</td></tr>
+<tr><td><code>CreditCardType</code></td><td>Kredi kartı türü</td><td>varchar</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>varchar</td></tr>
+<tr><td><code>IsACH</code></td><td>ACH hesabı mı?</td><td>char (1)</td></tr>
+<tr><td><code>RoutingNo</code></td><td>Banka yönlendirme numarası</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_Bank_ID</code></td><td><a href="C_Bank.html"><code>C_Bank</code></a></td><td>C_Bank_ID ile eşleşir</td></tr>
+<tr><td><code>C_PaymentProcessor_ID</code></td><td><a href="C_PaymentProcessor.html"><code>C_PaymentProcessor</code></a></td><td>C_PaymentProcessor_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="C_Payment.html"><code>C_Payment</code></a>, <a href="C_PaymentTransaction.html"><code>C_PaymentTransaction</code></a>, <a href="C_PaySelectionCheck.html"><code>C_PaySelectionCheck</code></a>, <a href="HR_Movement.html"><code>HR_Movement</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/01-cari.md#c_bp_bankaccount">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/C_BP_BankAccount.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

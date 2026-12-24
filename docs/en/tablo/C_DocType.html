@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_DocType table: Document types | iDempiere</title>
+<meta name="description" content="iDempiere table C_DocType: Document types. Descriptions and types of its 27 fields: C_DocType_ID, AD_PrintFormat_ID, C_DocTypeDifference_ID, C_DocTypeInvoice_ID, C_DocTypeProforma_ID, C_DocTypeShipment_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_DocType.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_DocType.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_DocType.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_DocType", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_DocType.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m8">Accounting</a></nav>
+<h1><code>C_DocType</code> table</h1>
+<p>Document types. Part of the Accounting module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>C_DocType_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_DocType_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_PrintFormat_ID</code></td><td>Print Format</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocTypeDifference_ID</code></td><td>Difference Document</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocTypeInvoice_ID</code></td><td>Document Type for Invoice</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocTypeProforma_ID</code></td><td>Document Type for ProForma</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocTypeShipment_ID</code></td><td>Document Type for Shipment</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DocBaseType</code></td><td>Document base type (<code>SOO</code> sales order, <code>POO</code> purchase order, <code>ARI</code> customer invoice, <code>ARC</code> customer credit memo, <code>API</code> vendor invoice, <code>APC</code> vendor credit memo, <code>ARR</code> receipt, <code>APP</code> payment, <code>MMS</code> shipment, <code>MMR</code> material receipt, <code>MMI</code> inventory, <code>MMM</code> movement, <code>GLJ</code> GL journal)</td><td>varchar</td></tr>
+<tr><td><code>DocNoSequence_ID</code></td><td>Document Sequence</td><td>numeric (10)</td></tr>
+<tr><td><code>DocSubTypeInv</code></td><td>Inv Sub Type (<code>CA</code> cost adjustment, <code>IU</code> internal use inventory, <code>PI</code> physical inventory)</td><td>varchar</td></tr>
+<tr><td><code>DocSubTypeSO</code></td><td>SO Sub Type (<code>OB</code> quotation, <code>ON</code> proposal, <code>PR</code> prepay order, <code>RM</code> return material, <code>SO</code> standard order, <code>WI</code> on credit order, <code>WP</code> warehouse order, <code>WR</code> POS order)</td><td>varchar</td></tr>
+<tr><td><code>DocumentCopies</code></td><td>Document Copies</td><td>numeric (10)</td></tr>
+<tr><td><code>DocumentNote</code></td><td>Document Note</td><td>varchar</td></tr>
+<tr><td><code>GL_Category_ID</code></td><td>GL Category</td><td>numeric (10)</td></tr>
+<tr><td><code>HasCharges</code></td><td>Charges</td><td>char (1)</td></tr>
+<tr><td><code>IsAutoGenerateInout</code></td><td>Generate Shipment</td><td>char (1)</td></tr>
+<tr><td><code>IsAutoGenerateInvoice</code></td><td>Generate Invoice</td><td>char (1)</td></tr>
+<tr><td><code>IsDefault</code></td><td>Default</td><td>char (1)</td></tr>
+<tr><td><code>IsDefaultCounterDoc</code></td><td>Default Counter Document</td><td>char (1)</td></tr>
+<tr><td><code>IsDocNoControlled</code></td><td>Document is Number Controlled</td><td>char (1)</td></tr>
+<tr><td><code>IsInTransit</code></td><td>In Transit</td><td>char (1)</td></tr>
+<tr><td><code>IsIndexed</code></td><td>Indexed</td><td>char (1)</td></tr>
+<tr><td><code>IsPickQAConfirm</code></td><td>Pick/QA Confirmation</td><td>char (1)</td></tr>
+<tr><td><code>IsSOTrx</code></td><td>Sales Transaction</td><td>char (1)</td></tr>
+<tr><td><code>IsShipConfirm</code></td><td>Ship/Receipt Confirmation</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PrintName</code></td><td>Print Text</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_PrintFormat_ID</code></td><td><a href="AD_PrintFormat.html"><code>AD_PrintFormat</code></a></td><td>matches AD_PrintFormat_ID</td></tr>
+<tr><td><code>DocNoSequence_ID</code></td><td><a href="AD_Sequence.html"><code>AD_Sequence</code></a></td><td>matches AD_Sequence_ID</td></tr>
+<tr><td><code>GL_Category_ID</code></td><td><a href="GL_Category.html"><code>GL_Category</code></a></td><td>matches GL_Category_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="M_StorageReservationLog.html"><code>M_StorageReservationLog</code></a>, <a href="M_Inventory.html"><code>M_Inventory</code></a>, <a href="M_Movement.html"><code>M_Movement</code></a>, <a href="DD_Order.html"><code>DD_Order</code></a>, <a href="C_Order.html"><code>C_Order</code></a>, <a href="M_InOut.html"><code>M_InOut</code></a>, <a href="M_RMA.html"><code>M_RMA</code></a>, <a href="M_Requisition.html"><code>M_Requisition</code></a>, <a href="C_Invoice.html"><code>C_Invoice</code></a>, <a href="C_InvoiceBatchLine.html"><code>C_InvoiceBatchLine</code></a>, <a href="C_ChargeType_DocType.html"><code>C_ChargeType_DocType</code></a>, <a href="C_Payment.html"><code>C_Payment</code></a>, <a href="C_AllocationHdr.html"><code>C_AllocationHdr</code></a>, <a href="C_DepositBatch.html"><code>C_DepositBatch</code></a>, <a href="C_BankStatement.html"><code>C_BankStatement</code></a>, <a href="C_POS.html"><code>C_POS</code></a>, <a href="GL_Journal.html"><code>GL_Journal</code></a>, <a href="GL_JournalBatch.html"><code>GL_JournalBatch</code></a>, <a href="GL_JournalGenerator.html"><code>GL_JournalGenerator</code></a>, <a href="GL_Distribution.html"><code>GL_Distribution</code></a>, <a href="C_DocTypeCounter.html"><code>C_DocTypeCounter</code></a>, <a href="M_Production.html"><code>M_Production</code></a>, <a href="PP_Order.html"><code>PP_Order</code></a>, <a href="PP_Cost_Collector.html"><code>PP_Cost_Collector</code></a>, <a href="A_Asset_Addition.html"><code>A_Asset_Addition</code></a>, <a href="A_Asset_Disposed.html"><code>A_Asset_Disposed</code></a>, <a href="A_Asset_Reval_Entry.html"><code>A_Asset_Reval_Entry</code></a>, <a href="A_Depreciation_Entry.html"><code>A_Depreciation_Entry</code></a>, <a href="HR_Process.html"><code>HR_Process</code></a>, <a href="AD_Document_Action_Access.html"><code>AD_Document_Action_Access</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/09-muhasebe.md#c_doctype">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/C_DocType.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

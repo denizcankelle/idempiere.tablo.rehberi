@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_Product_PO table: Vendor details of a product | iDempiere</title>
+<meta name="description" content="iDempiere table M_Product_PO: Vendor details of a product. Descriptions and types of its 23 fields: C_BPartner_ID, C_Currency_ID, C_UOM_ID, CostPerOrder, DeliveryTime_Actual, DeliveryTime_Promised.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Product_PO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Product_PO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Product_PO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_Product_PO", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Product_PO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m1">Product</a></nav>
+<h1><code>M_Product_PO</code> table</h1>
+<p>Vendor details of a product. Part of the Product module in the iDempiere database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td>Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td>UOM</td><td>numeric (10)</td></tr>
+<tr><td><code>CostPerOrder</code></td><td>Cost per Order</td><td>numeric</td></tr>
+<tr><td><code>DeliveryTime_Actual</code></td><td>Actual Delivery Time</td><td>numeric (10)</td></tr>
+<tr><td><code>DeliveryTime_Promised</code></td><td>Promised Delivery Time</td><td>numeric (10)</td></tr>
+<tr><td><code>Discontinued</code></td><td>Discontinued</td><td>char (1)</td></tr>
+<tr><td><code>DiscontinuedAt</code></td><td>Discontinued At</td><td>timestamp</td></tr>
+<tr><td><code>IsCurrentVendor</code></td><td>Current vendor</td><td>char (1)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>Manufacturer</code></td><td>Manufacturer</td><td>varchar</td></tr>
+<tr><td><code>Order_Min</code></td><td>Minimum Order Qty</td><td>numeric</td></tr>
+<tr><td><code>Order_Pack</code></td><td>Order Pack Qty</td><td>numeric</td></tr>
+<tr><td><code>PriceEffective</code></td><td>Price effective</td><td>timestamp</td></tr>
+<tr><td><code>PriceLastInv</code></td><td>Last Invoice Price</td><td>numeric</td></tr>
+<tr><td><code>PriceLastPO</code></td><td>Last PO Price</td><td>numeric</td></tr>
+<tr><td><code>PriceList</code></td><td>List Price</td><td>numeric</td></tr>
+<tr><td><code>PricePO</code></td><td>PO Price</td><td>numeric</td></tr>
+<tr><td><code>QualityRating</code></td><td>Quality Rating</td><td>numeric (10)</td></tr>
+<tr><td><code>RoyaltyAmt</code></td><td>Royalty Amount</td><td>numeric</td></tr>
+<tr><td><code>UPC</code></td><td>UPC/EAN</td><td>varchar</td></tr>
+<tr><td><code>VendorCategory</code></td><td>Partner Category</td><td>varchar</td></tr>
+<tr><td><code>VendorProductNo</code></td><td>Partner Product Key</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>matches C_UOM_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/02-urun.md#m_product_po">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/M_Product_PO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

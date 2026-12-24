@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_Attribute table: Product attributes | iDempiere</title>
+<meta name="description" content="iDempiere table M_Attribute: Product attributes. Descriptions and types of its 12 fields: M_Attribute_ID, AD_Reference_ID, AD_Reference_Value_ID, AD_Val_Rule_ID, AttributeValueType, DateFormat.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Attribute.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Attribute.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Attribute.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_Attribute", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Attribute.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m1">Product</a></nav>
+<h1><code>M_Attribute</code> table</h1>
+<p>Product attributes. Part of the Product module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>M_Attribute_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>M_Attribute_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_ID</code></td><td>Reference</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td>Reference Key</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td>Dynamic Validation</td><td>numeric (10)</td></tr>
+<tr><td><code>AttributeValueType</code></td><td>Attribute Value Type</td><td>varchar</td></tr>
+<tr><td><code>DateFormat</code></td><td>Date Format</td><td>varchar</td></tr>
+<tr><td><code>DefaultValue</code></td><td>Default Logic</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Entity Type</td><td>varchar</td></tr>
+<tr><td><code>IsInstanceAttribute</code></td><td>Instance Attribute</td><td>char (1)</td></tr>
+<tr><td><code>IsMandatory</code></td><td>Mandatory</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Reference_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>matches AD_Reference_ID</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>matches AD_Reference_ID</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td><a href="AD_Val_Rule.html"><code>AD_Val_Rule</code></a></td><td>matches AD_Val_Rule_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="M_AttributeValue.html"><code>M_AttributeValue</code></a>, <a href="M_AttributeUse.html"><code>M_AttributeUse</code></a>, <a href="M_AttributeInstance.html"><code>M_AttributeInstance</code></a>, <a href="QM_SpecificationLine.html"><code>QM_SpecificationLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/02-urun.md#m_attribute">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/M_Attribute.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

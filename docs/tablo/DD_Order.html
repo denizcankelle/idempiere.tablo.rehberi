@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DD_Order tablosu: Dağıtım emirleri | iDempiere</title>
+<meta name="description" content="iDempiere DD_Order tablosu: Dağıtım emirleri. 55 alanın Türkçe açıklaması ve tipi: DD_Order_ID, AD_OrgTrx_ID, AD_User_ID, C_Activity_ID, C_BPartner_ID, C_BPartner_Location_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/DD_Order.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/DD_Order.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/DD_Order.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DD_Order", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/DD_Order.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m3">Stok ve Depo</a></nav>
+<h1><code>DD_Order</code> tablosu</h1>
+<p>Dağıtım emirleri. iDempiere veritabanında, Stok ve Depo modülünde yer alır.</p>
+<p>Birincil anahtar: <code>DD_Order_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DD_Order_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_OrgTrx_ID</code></td><td>İşlemi yapan organizasyon</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>Kullanıcı veya ilgili kişi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td>Faaliyet (masraf) merkezi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_Location_ID</code></td><td>Cari adresi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td>Kampanya</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td>Masraf kalemi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Belge tipi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td>Fatura</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Order_ID</code></td><td>Sipariş</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Project_ID</code></td><td>Proje</td><td>numeric (10)</td></tr>
+<tr><td><code>ChargeAmt</code></td><td>Masraf tutarı</td><td>numeric</td></tr>
+<tr><td><code>CreateConfirm</code></td><td>Onay belgesi oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>CreateFrom</code></td><td>Satırları başka kayıttan oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>CreatePackage</code></td><td>Paket oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>DateOrdered</code></td><td>Sipariş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DatePrinted</code></td><td>Yazdırılma tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DatePromised</code></td><td>Söz verilen tarih</td><td>timestamp</td></tr>
+<tr><td><code>DateReceived</code></td><td>Teslim alma tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DeliveryRule</code></td><td>Teslim kuralı (<code>A</code> stok oldukça, <code>F</code> stoka bakmadan, <code>L</code> satır tamamlanınca, <code>M</code> elle, <code>O</code> sipariş tamamlanınca, <code>R</code> ödemeden sonra)</td><td>varchar</td></tr>
+<tr><td><code>DeliveryViaRule</code></td><td>Teslim yolu (<code>D</code> teslimat, <code>P</code> müşteri alır, <code>S</code> taşıyıcı)</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Yapılacak belge işlemi (<code>AP</code> onayla, <code>CL</code> kapat, <code>CO</code> tamamla, <code>IN</code> geçersiz kıl, <code>PO</code> muhasebeleştir, <code>PR</code> hazırla, <code>RA</code> yeni tarihle ters çevir, <code>RC</code> aynı tarihle ters çevir, <code>RE</code> yeniden aç, <code>RJ</code> reddet, <code>VO</code> iptal et, <code>WC</code> tamamlanmayı bekle, <code>XL</code> kilidi aç)</td><td>varchar</td></tr>
+<tr><td><code>DocStatus</code></td><td>Belge durumu (<code>??</code> bilinmiyor, <code>AP</code> onaylandı, <code>CL</code> kapandı, <code>CO</code> tamamlandı, <code>DR</code> taslak, <code>IN</code> geçersiz, <code>IP</code> işlemde, <code>NA</code> onaylanmadı, <code>RE</code> ters çevrildi, <code>VO</code> iptal edildi, <code>WC</code> onay bekliyor, <code>WP</code> ödeme bekliyor)</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>FreightAmt</code></td><td>Navlun tutarı</td><td>numeric</td></tr>
+<tr><td><code>FreightCostRule</code></td><td>Navlun kuralı (<code>C</code> hesaplanan, <code>F</code> sabit fiyat, <code>I</code> navlun dahil, <code>L</code> satır, <code>U</code> müşterinin taşıyıcı hesabı)</td><td>varchar</td></tr>
+<tr><td><code>GenerateTo</code></td><td>Belge oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>IsApproved</code></td><td>Onaylandı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsDelivered</code></td><td>Teslim edildi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsDropShip</code></td><td>Doğrudan sevkiyat mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsInDispute</code></td><td>İtirazlı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsInTransit</code></td><td>Yolda mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsPrinted</code></td><td>Yazdırıldı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsSOTrx</code></td><td>Satış işlemi mi? (<code>Y</code> satış, <code>N</code> alış)</td><td>char (1)</td></tr>
+<tr><td><code>IsSelected</code></td><td>Seçildi mi?</td><td>char (1)</td></tr>
+<tr><td><code>M_Shipper_ID</code></td><td>Taşıyıcı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td>Depo</td><td>numeric (10)</td></tr>
+<tr><td><code>NoPackages</code></td><td>Paket sayısı</td><td>numeric (10)</td></tr>
+<tr><td><code>POReference</code></td><td>Karşı tarafın sipariş numarası</td><td>varchar</td></tr>
+<tr><td><code>PickDate</code></td><td>Toplama tarihi</td><td>timestamp</td></tr>
+<tr><td><code>Posted</code></td><td>Muhasebeleşti mi?</td><td>char (1)</td></tr>
+<tr><td><code>PriorityRule</code></td><td>Öncelik (<code>1</code> acil, <code>3</code> yüksek, <code>5</code> orta, <code>7</code> düşük, <code>9</code> önemsiz)</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>ProcessedOn</code></td><td>İşlenme zamanı</td><td>numeric</td></tr>
+<tr><td><code>Ref_Order_ID</code></td><td>Bağlantılı sipariş</td><td>numeric (10)</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td>Satış temsilcisi</td><td>numeric (10)</td></tr>
+<tr><td><code>SendEMail</code></td><td>E-posta gönderilsin mi?</td><td>char (1)</td></tr>
+<tr><td><code>ShipDate</code></td><td>Sevk tarihi</td><td>timestamp</td></tr>
+<tr><td><code>TrackingNo</code></td><td>Kargo takip numarası</td><td>varchar</td></tr>
+<tr><td><code>User1_ID</code></td><td>Kullanıcı hesap boyutu 1</td><td>numeric (10)</td></tr>
+<tr><td><code>User2_ID</code></td><td>Kullanıcı hesap boyutu 2</td><td>numeric (10)</td></tr>
+<tr><td><code>Volume</code></td><td>Hacim</td><td>numeric</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td><a href="C_Activity.html"><code>C_Activity</code></a></td><td>C_Activity_ID ile eşleşir</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_BPartner_Location_ID</code></td><td><a href="C_BPartner_Location.html"><code>C_BPartner_Location</code></a></td><td>C_BPartner_Location_ID ile eşleşir</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td><a href="C_Campaign.html"><code>C_Campaign</code></a></td><td>C_Campaign_ID ile eşleşir</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td><a href="C_Charge.html"><code>C_Charge</code></a></td><td>C_Charge_ID ile eşleşir</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>C_DocType_ID ile eşleşir</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td><a href="C_Invoice.html"><code>C_Invoice</code></a></td><td>C_Invoice_ID ile eşleşir</td></tr>
+<tr><td><code>C_Order_ID</code></td><td><a href="C_Order.html"><code>C_Order</code></a></td><td>C_Order_ID ile eşleşir</td></tr>
+<tr><td><code>C_Project_ID</code></td><td><a href="C_Project.html"><code>C_Project</code></a></td><td>C_Project_ID ile eşleşir</td></tr>
+<tr><td><code>M_Shipper_ID</code></td><td><a href="M_Shipper.html"><code>M_Shipper</code></a></td><td>M_Shipper_ID ile eşleşir</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td><a href="M_Warehouse.html"><code>M_Warehouse</code></a></td><td>M_Warehouse_ID ile eşleşir</td></tr>
+<tr><td><code>Ref_Order_ID</code></td><td><a href="C_Order.html"><code>C_Order</code></a></td><td>C_Order_ID ile eşleşir</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>User1_ID</code></td><td><a href="C_ElementValue.html"><code>C_ElementValue</code></a></td><td>C_ElementValue_ID ile eşleşir</td></tr>
+<tr><td><code>User2_ID</code></td><td><a href="C_ElementValue.html"><code>C_ElementValue</code></a></td><td>C_ElementValue_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="M_Movement.html"><code>M_Movement</code></a>, <a href="DD_OrderLine.html"><code>DD_OrderLine</code></a>, <a href="PP_MRP.html"><code>PP_MRP</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/04-stok.md#dd_order">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DD_Order.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

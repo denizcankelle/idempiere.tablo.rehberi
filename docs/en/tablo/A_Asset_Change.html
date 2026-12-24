@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A_Asset_Change table: Asset change history | iDempiere</title>
+<meta name="description" content="iDempiere table A_Asset_Change: Asset change history. Descriptions and types of its 45 fields: A_Asset_Change_ID, AD_User_ID, A_Accumdepreciation_Acct, A_Asset_Acct, A_Asset_Acct_ID, A_Asset_Addition_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Change.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/A_Asset_Change.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Change.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "A_Asset_Change", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Change.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m11">Fixed Assets</a></nav>
+<h1><code>A_Asset_Change</code> table</h1>
+<p>Asset change history. Part of the Fixed Assets module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>A_Asset_Change_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>A_Asset_Change_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>User/Contact</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Accumdepreciation_Acct</code></td><td>Accumulated Depreciation Account</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Acct</code></td><td>Asset Acct</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Acct_ID</code></td><td>A_Asset_Acct_ID</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Addition_ID</code></td><td>Asset Addition</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_CreateDate</code></td><td>Create Date</td><td>timestamp</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td>Asset</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Retirement_ID</code></td><td>Asset Retirement</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_RevalDate</code></td><td>Revaluation Date</td><td>timestamp</td></tr>
+<tr><td><code>A_Depreciation_Acct</code></td><td>Depreciation Account</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Depreciation_Table_Header_ID</code></td><td>A_Depreciation_Table_Header_ID</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Disposal_Loss_Acct</code></td><td>Disposal Loss Acct</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Disposal_Revenue_Acct</code></td><td>Disposal Revenue Acct</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Parent_Asset_ID</code></td><td>Parent Asset</td><td>numeric (10)</td></tr>
+<tr><td><code>A_QTY_Current</code></td><td>Current Quantity</td><td>numeric</td></tr>
+<tr><td><code>A_Salvage_Value</code></td><td>Asset Salvage Value</td><td>numeric</td></tr>
+<tr><td><code>A_Split_Percent</code></td><td>Split Percent</td><td>numeric</td></tr>
+<tr><td><code>AssetDepreciationDate</code></td><td>Asset Depreciation Date</td><td>timestamp</td></tr>
+<tr><td><code>AssetDisposalDate</code></td><td>Asset Disposal Date</td><td>timestamp</td></tr>
+<tr><td><code>AssetMarketValueAmt</code></td><td>Market value Amount</td><td>numeric</td></tr>
+<tr><td><code>AssetServiceDate</code></td><td>In Service Date</td><td>timestamp</td></tr>
+<tr><td><code>AssetValueAmt</code></td><td>Asset value</td><td>numeric</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Accounting Schema</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_Location_ID</code></td><td>Partner Location</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Location_ID</code></td><td>Address</td><td>numeric (10)</td></tr>
+<tr><td><code>C_ValidCombination_ID</code></td><td>Combination</td><td>numeric (10)</td></tr>
+<tr><td><code>ChangeAmt</code></td><td>Change Amt</td><td>numeric</td></tr>
+<tr><td><code>ChangeDate</code></td><td>Change Date</td><td>timestamp</td></tr>
+<tr><td><code>ChangeType</code></td><td>Change Type (<code>ADD</code> addition, <code>BAL</code> balance, <code>CRT</code> create, <code>DEP</code> depreciation, <code>DIS</code> disposal, <code>EXP</code> expense, <code>FOR</code> forecast, <code>IMP</code> import, <code>RVL</code> revaluation, <code>SET</code> setup, <code>SPL</code> split, <code>TRN</code> transfer, <code>UPD</code> update, <code>USE</code> usage)</td><td>varchar</td></tr>
+<tr><td><code>DateAcct</code></td><td>Account Date</td><td>timestamp</td></tr>
+<tr><td><code>IsDepreciated</code></td><td>Depreciate</td><td>char (1)</td></tr>
+<tr><td><code>IsDisposed</code></td><td>Disposed</td><td>char (1)</td></tr>
+<tr><td><code>IsFullyDepreciated</code></td><td>Fully depreciated</td><td>char (1)</td></tr>
+<tr><td><code>IsInPosession</code></td><td>In Possession</td><td>char (1)</td></tr>
+<tr><td><code>IsOwned</code></td><td>Owned</td><td>char (1)</td></tr>
+<tr><td><code>LifeUseUnits</code></td><td>Life use</td><td>numeric (10)</td></tr>
+<tr><td><code>Lot</code></td><td>Lot No</td><td>varchar</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting Type (<code>A</code> actual, <code>B</code> budget, <code>E</code> commitment, <code>R</code> reservation, <code>S</code> statistical)</td><td>varchar</td></tr>
+<tr><td><code>SerNo</code></td><td>Serial No</td><td>varchar</td></tr>
+<tr><td><code>UseLifeMonths</code></td><td>Usable Life - Months</td><td>numeric (10)</td></tr>
+<tr><td><code>UseLifeYears</code></td><td>Usable Life - Years</td><td>numeric</td></tr>
+<tr><td><code>UseUnits</code></td><td>Use units</td><td>numeric (10)</td></tr>
+<tr><td><code>VersionNo</code></td><td>Version No</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>matches AD_User_ID</td></tr>
+<tr><td><code>A_Accumdepreciation_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>matches C_ValidCombination_ID</td></tr>
+<tr><td><code>A_Asset_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>matches C_ValidCombination_ID</td></tr>
+<tr><td><code>A_Asset_Acct_ID</code></td><td><a href="A_Asset_Acct.html"><code>A_Asset_Acct</code></a></td><td>matches A_Asset_Acct_ID</td></tr>
+<tr><td><code>A_Asset_Addition_ID</code></td><td><a href="A_Asset_Addition.html"><code>A_Asset_Addition</code></a></td><td>matches A_Asset_Addition_ID</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>matches A_Asset_ID</td></tr>
+<tr><td><code>A_Asset_Retirement_ID</code></td><td><a href="A_Asset_Retirement.html"><code>A_Asset_Retirement</code></a></td><td>matches A_Asset_Retirement_ID</td></tr>
+<tr><td><code>A_Depreciation_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>matches C_ValidCombination_ID</td></tr>
+<tr><td><code>A_Depreciation_Table_Header_ID</code></td><td><a href="A_Depreciation_Table_Header.html"><code>A_Depreciation_Table_Header</code></a></td><td>matches A_Depreciation_Table_Header_ID</td></tr>
+<tr><td><code>A_Disposal_Loss_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>matches C_ValidCombination_ID</td></tr>
+<tr><td><code>A_Disposal_Revenue_Acct</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>matches C_ValidCombination_ID</td></tr>
+<tr><td><code>A_Parent_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>matches A_Asset_ID</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>matches C_AcctSchema_ID</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>C_BPartner_Location_ID</code></td><td><a href="C_BPartner_Location.html"><code>C_BPartner_Location</code></a></td><td>matches C_BPartner_Location_ID</td></tr>
+<tr><td><code>C_Location_ID</code></td><td><a href="C_Location.html"><code>C_Location</code></a></td><td>matches C_Location_ID</td></tr>
+<tr><td><code>C_ValidCombination_ID</code></td><td><a href="C_ValidCombination.html"><code>C_ValidCombination</code></a></td><td>matches C_ValidCombination_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/12-varlik.md#a_asset_change">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/A_Asset_Change.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

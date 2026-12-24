@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A_Depreciation_Exp table: Depreciation schedule lines | iDempiere</title>
+<meta name="description" content="iDempiere table A_Depreciation_Exp: Depreciation schedule lines. Descriptions and types of its 26 fields: A_Depreciation_Exp_ID, A_Accumulated_Depr, A_Accumulated_Depr_Delta, A_Accumulated_Depr_F, A_Asset_Addition_ID, A_Asset_Cost.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Depreciation_Exp.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/A_Depreciation_Exp.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Depreciation_Exp.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "A_Depreciation_Exp", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Depreciation_Exp.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m11">Fixed Assets</a></nav>
+<h1><code>A_Depreciation_Exp</code> table</h1>
+<p>Depreciation schedule lines. Part of the Fixed Assets module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>A_Depreciation_Exp_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>A_Depreciation_Exp_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Accumulated_Depr</code></td><td>Accumulated Depreciation</td><td>numeric</td></tr>
+<tr><td><code>A_Accumulated_Depr_Delta</code></td><td>Accumulated Depreciation (delta)</td><td>numeric</td></tr>
+<tr><td><code>A_Accumulated_Depr_F</code></td><td>Accumulated Depreciation (fiscal)</td><td>numeric</td></tr>
+<tr><td><code>A_Asset_Addition_ID</code></td><td>Asset Addition</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Cost</code></td><td>Asset Cost</td><td>numeric</td></tr>
+<tr><td><code>A_Asset_Disposed_ID</code></td><td>Asset Retirement</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td>Asset</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_Remaining</code></td><td>Remaining Amt</td><td>numeric</td></tr>
+<tr><td><code>A_Asset_Remaining_F</code></td><td>Remaining Amt (fiscal)</td><td>numeric</td></tr>
+<tr><td><code>A_Depreciation_Entry_ID</code></td><td>Depreciation Entry</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Entry_Type</code></td><td>Posting Type</td><td>varchar</td></tr>
+<tr><td><code>A_Period</code></td><td>Asset Period</td><td>numeric (10)</td></tr>
+<tr><td><code>CR_Account_ID</code></td><td>Account (credit)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Accounting Schema</td><td>numeric (10)</td></tr>
+<tr><td><code>DR_Account_ID</code></td><td>Account (debit)</td><td>numeric (10)</td></tr>
+<tr><td><code>DateAcct</code></td><td>Account Date</td><td>timestamp</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>Expense</code></td><td>Expense</td><td>numeric</td></tr>
+<tr><td><code>Expense_F</code></td><td>Expense (fiscal)</td><td>numeric</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsDepreciated</code></td><td>Depreciate</td><td>char (1)</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting Type (<code>A</code> actual, <code>B</code> budget, <code>E</code> commitment, <code>R</code> reservation, <code>S</code> statistical)</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+<tr><td><code>UseLifeMonths</code></td><td>Usable Life - Months</td><td>numeric (10)</td></tr>
+<tr><td><code>UseLifeMonths_F</code></td><td>Use Life - Months (fiscal)</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>A_Asset_Addition_ID</code></td><td><a href="A_Asset_Addition.html"><code>A_Asset_Addition</code></a></td><td>matches A_Asset_Addition_ID</td></tr>
+<tr><td><code>A_Asset_Disposed_ID</code></td><td><a href="A_Asset_Disposed.html"><code>A_Asset_Disposed</code></a></td><td>matches A_Asset_Disposed_ID</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>matches A_Asset_ID</td></tr>
+<tr><td><code>A_Depreciation_Entry_ID</code></td><td><a href="A_Depreciation_Entry.html"><code>A_Depreciation_Entry</code></a></td><td>matches A_Depreciation_Entry_ID</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>matches C_AcctSchema_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/12-varlik.md#a_depreciation_exp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/A_Depreciation_Exp.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

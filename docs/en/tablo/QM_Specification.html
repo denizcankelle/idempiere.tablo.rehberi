@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QM_Specification table: Quality specifications | iDempiere</title>
+<meta name="description" content="iDempiere table QM_Specification: Quality specifications. Descriptions and types of its 10 fields: QM_Specification_ID, AD_Workflow_ID, Description, M_AttributeSet_ID, M_Product_ID, Name.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/QM_Specification.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/QM_Specification.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/QM_Specification.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "QM_Specification", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/QM_Specification.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m1">Product</a></nav>
+<h1><code>QM_Specification</code> table</h1>
+<p>Quality specifications. Part of the Product module in the iDempiere database.</p>
+<p>Primary key: <code>QM_Specification_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>QM_Specification_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Workflow_ID</code></td><td>Workflow</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>M_AttributeSet_ID</code></td><td>Attribute Set</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PP_Product_BOM_ID</code></td><td>BOM &amp;</td><td>numeric (10)</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>timestamp</td></tr>
+<tr><td><code>Value</code></td><td>Search Key</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Workflow_ID</code></td><td><a href="AD_Workflow.html"><code>AD_Workflow</code></a></td><td>matches AD_Workflow_ID</td></tr>
+<tr><td><code>M_AttributeSet_ID</code></td><td><a href="M_AttributeSet.html"><code>M_AttributeSet</code></a></td><td>matches M_AttributeSet_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+<tr><td><code>PP_Product_BOM_ID</code></td><td><a href="PP_Product_BOM.html"><code>PP_Product_BOM</code></a></td><td>matches PP_Product_BOM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QM_SpecificationLine.html"><code>QM_SpecificationLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/02-urun.md#qm_specification">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/QM_Specification.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

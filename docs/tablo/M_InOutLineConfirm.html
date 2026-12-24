@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_InOutLineConfirm tablosu: Sevkiyat onayı satırları | iDempiere</title>
+<meta name="description" content="iDempiere M_InOutLineConfirm tablosu: Sevkiyat onayı satırları. 12 alanın Türkçe açıklaması ve tipi: M_InOutLineConfirm_ID, C_InvoiceLine_ID, ConfirmationNo, ConfirmedQty, Description, DifferenceQty.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_InOutLineConfirm.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_InOutLineConfirm.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_InOutLineConfirm.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_InOutLineConfirm", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_InOutLineConfirm.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Sevkiyat</a></nav>
+<h1><code>M_InOutLineConfirm</code> tablosu</h1>
+<p>Sevkiyat onayı satırları. iDempiere veritabanında, Sipariş ve Sevkiyat modülünde yer alır.</p>
+<p>Birincil anahtar: <code>M_InOutLineConfirm_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_InOutLineConfirm_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_InvoiceLine_ID</code></td><td>Fatura satırı</td><td>numeric (10)</td></tr>
+<tr><td><code>ConfirmationNo</code></td><td>Onay numarası</td><td>varchar</td></tr>
+<tr><td><code>ConfirmedQty</code></td><td>Onaylanan miktar</td><td>numeric</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DifferenceQty</code></td><td>Fark</td><td>numeric</td></tr>
+<tr><td><code>M_InOutConfirm_ID</code></td><td>Sevkiyat veya kabul onayı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_InOutLine_ID</code></td><td>Sevkiyat veya mal kabul satırı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_InventoryLine_ID</code></td><td>Sayım satırı</td><td>numeric (10)</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>ScrappedQty</code></td><td>Hurda miktarı</td><td>numeric</td></tr>
+<tr><td><code>TargetQty</code></td><td>Hedef miktar</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_InvoiceLine_ID</code></td><td><a href="C_InvoiceLine.html"><code>C_InvoiceLine</code></a></td><td>C_InvoiceLine_ID ile eşleşir</td></tr>
+<tr><td><code>M_InOutConfirm_ID</code></td><td><a href="M_InOutConfirm.html"><code>M_InOutConfirm</code></a></td><td>M_InOutConfirm_ID ile eşleşir</td></tr>
+<tr><td><code>M_InOutLine_ID</code></td><td><a href="M_InOutLine.html"><code>M_InOutLine</code></a></td><td>M_InOutLine_ID ile eşleşir</td></tr>
+<tr><td><code>M_InventoryLine_ID</code></td><td><a href="M_InventoryLine.html"><code>M_InventoryLine</code></a></td><td>M_InventoryLine_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/05-siparis.md#m_inoutlineconfirm">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_InOutLineConfirm.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

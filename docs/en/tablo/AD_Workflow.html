@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_Workflow table: Workflow and routing definitions | iDempiere</title>
+<meta name="description" content="iDempiere table AD_Workflow: Workflow and routing definitions. Descriptions and types of its 38 fields: AD_Workflow_ID, AD_CtxHelp_ID, AD_Table_ID, AD_WF_Node_ID, AD_WF_Responsible_ID, AD_WorkflowProcessor_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Workflow.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Workflow.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Workflow.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_Workflow", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Workflow.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m17">Application Dictionary and Workflow</a></nav>
+<h1><code>AD_Workflow</code> table</h1>
+<p>Workflow and routing definitions. Part of the Application Dictionary and Workflow module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>AD_Workflow_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AD_Workflow_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_CtxHelp_ID</code></td><td>Context Help</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Table_ID</code></td><td>Table</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WF_Node_ID</code></td><td>Node</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WF_Responsible_ID</code></td><td>Workflow Responsible</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WorkflowProcessor_ID</code></td><td>Workflow Processor</td><td>numeric (10)</td></tr>
+<tr><td><code>AccessLevel</code></td><td>Data Access Level (<code>1</code> organization, <code>2</code> client only, <code>3</code> Client+Organization, <code>4</code> system only, <code>6</code> System+Client, <code>7</code> all)</td><td>varchar</td></tr>
+<tr><td><code>Author</code></td><td>Author</td><td>varchar</td></tr>
+<tr><td><code>Cost</code></td><td>Cost</td><td>numeric</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Document No</td><td>varchar</td></tr>
+<tr><td><code>Duration</code></td><td>Duration</td><td>numeric (10)</td></tr>
+<tr><td><code>DurationUnit</code></td><td>Duration Unit</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Entity Type</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsBetaFunctionality</code></td><td>Beta Functionality</td><td>char (1)</td></tr>
+<tr><td><code>IsDefault</code></td><td>Default</td><td>char (1)</td></tr>
+<tr><td><code>IsValid</code></td><td>Valid</td><td>char (1)</td></tr>
+<tr><td><code>Limit</code></td><td>Duration Limit</td><td>numeric (10)</td></tr>
+<tr><td><code>MovingTime</code></td><td>Moving Time</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>OverlapUnits</code></td><td>Overlap Units</td><td>numeric</td></tr>
+<tr><td><code>Priority</code></td><td>Priority</td><td>numeric (10)</td></tr>
+<tr><td><code>ProcessType</code></td><td>Process Type</td><td>varchar</td></tr>
+<tr><td><code>PublishStatus</code></td><td>Publication Status (<code>R</code> released, <code>T</code> test, <code>U</code> under revision, <code>V</code> void)</td><td>varchar</td></tr>
+<tr><td><code>QtyBatchSize</code></td><td>Qty Batch Size</td><td>numeric</td></tr>
+<tr><td><code>QueuingTime</code></td><td>Queuing Time</td><td>numeric (10)</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td>Resource</td><td>numeric (10)</td></tr>
+<tr><td><code>SetupTime</code></td><td>Setup Time</td><td>numeric (10)</td></tr>
+<tr><td><code>UnitsCycles</code></td><td>Units by Cycles</td><td>numeric</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>timestamp</td></tr>
+<tr><td><code>Value</code></td><td>Search Key</td><td>varchar</td></tr>
+<tr><td><code>Version</code></td><td>Version</td><td>numeric (10)</td></tr>
+<tr><td><code>WaitingTime</code></td><td>Waiting Time</td><td>numeric (10)</td></tr>
+<tr><td><code>WorkflowType</code></td><td>Workflow Type</td><td>varchar</td></tr>
+<tr><td><code>WorkingTime</code></td><td>Working Time</td><td>numeric (10)</td></tr>
+<tr><td><code>Yield</code></td><td>Yield %</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Table_ID</code></td><td><a href="AD_Table.html"><code>AD_Table</code></a></td><td>matches AD_Table_ID</td></tr>
+<tr><td><code>AD_WF_Node_ID</code></td><td><a href="AD_WF_Node.html"><code>AD_WF_Node</code></a></td><td>matches AD_WF_Node_ID</td></tr>
+<tr><td><code>AD_WF_Responsible_ID</code></td><td><a href="AD_WF_Responsible.html"><code>AD_WF_Responsible</code></a></td><td>matches AD_WF_Responsible_ID</td></tr>
+<tr><td><code>AD_WorkflowProcessor_ID</code></td><td><a href="AD_WorkflowProcessor.html"><code>AD_WorkflowProcessor</code></a></td><td>matches AD_WorkflowProcessor_ID</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td><a href="S_Resource.html"><code>S_Resource</code></a></td><td>matches S_Resource_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="QM_Specification.html"><code>QM_Specification</code></a>, <a href="PP_Product_Planning.html"><code>PP_Product_Planning</code></a>, <a href="PP_Order.html"><code>PP_Order</code></a>, <a href="PP_Order_Cost.html"><code>PP_Order_Cost</code></a>, <a href="PP_Order_Workflow.html"><code>PP_Order_Workflow</code></a>, <a href="PP_Order_Node.html"><code>PP_Order_Node</code></a>, <a href="HR_Process.html"><code>HR_Process</code></a>, <a href="AD_Workflow_Access.html"><code>AD_Workflow_Access</code></a>, <a href="AD_Menu.html"><code>AD_Menu</code></a>, <a href="AD_Process.html"><code>AD_Process</code></a>, <a href="AD_WF_Node.html"><code>AD_WF_Node</code></a>, <a href="AD_WF_Process.html"><code>AD_WF_Process</code></a>, <a href="AD_WF_Activity.html"><code>AD_WF_Activity</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/18-sozluk.md#ad_workflow">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AD_Workflow.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

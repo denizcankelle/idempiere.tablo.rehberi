@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_Measure tablosu: Performans ölçüleri | iDempiere</title>
+<meta name="description" content="iDempiere PA_Measure tablosu: Performans ölçüleri. 12 alanın Türkçe açıklaması ve tipi: PA_Measure_ID, C_ProjectType_ID, Description, ManualNote, MeasureDataType, MeasureType.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PA_Measure.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PA_Measure.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PA_Measure.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_Measure", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PA_Measure.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m15">Finansal Rapor ve Hedef</a></nav>
+<h1><code>PA_Measure</code> tablosu</h1>
+<p>Performans ölçüleri. iDempiere veritabanında, Finansal Rapor ve Hedef modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PA_Measure_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PA_Measure_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_ProjectType_ID</code></td><td>Proje türü</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>ManualNote</code></td><td>Not</td><td>varchar</td></tr>
+<tr><td><code>MeasureDataType</code></td><td>Ölçü veri türü</td><td>varchar</td></tr>
+<tr><td><code>MeasureType</code></td><td>Ölçü türü</td><td>varchar</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>PA_Benchmark_ID</code></td><td>Karşılaştırma ölçütü</td><td>numeric (10)</td></tr>
+<tr><td><code>PA_Hierarchy_ID</code></td><td>Raporlama hiyerarşisi</td><td>numeric (10)</td></tr>
+<tr><td><code>PA_MeasureCalc_ID</code></td><td>Ölçü hesaplaması</td><td>numeric (10)</td></tr>
+<tr><td><code>PA_Ratio_ID</code></td><td>Oran</td><td>numeric (10)</td></tr>
+<tr><td><code>R_RequestType_ID</code></td><td>Talep türü</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_ProjectType_ID</code></td><td><a href="C_ProjectType.html"><code>C_ProjectType</code></a></td><td>C_ProjectType_ID ile eşleşir</td></tr>
+<tr><td><code>PA_Benchmark_ID</code></td><td><a href="PA_Benchmark.html"><code>PA_Benchmark</code></a></td><td>PA_Benchmark_ID ile eşleşir</td></tr>
+<tr><td><code>PA_Hierarchy_ID</code></td><td><a href="PA_Hierarchy.html"><code>PA_Hierarchy</code></a></td><td>PA_Hierarchy_ID ile eşleşir</td></tr>
+<tr><td><code>PA_MeasureCalc_ID</code></td><td><a href="PA_MeasureCalc.html"><code>PA_MeasureCalc</code></a></td><td>PA_MeasureCalc_ID ile eşleşir</td></tr>
+<tr><td><code>PA_Ratio_ID</code></td><td><a href="PA_Ratio.html"><code>PA_Ratio</code></a></td><td>PA_Ratio_ID ile eşleşir</td></tr>
+<tr><td><code>R_RequestType_ID</code></td><td><a href="R_RequestType.html"><code>R_RequestType</code></a></td><td>R_RequestType_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PA_Goal.html"><code>PA_Goal</code></a>, <a href="PA_Achievement.html"><code>PA_Achievement</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/16-rapor.md#pa_measure">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA_Measure.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

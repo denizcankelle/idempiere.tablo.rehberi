@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PP_Product_BOM tablosu: Ürün ağaçları | iDempiere</title>
+<meta name="description" content="iDempiere PP_Product_BOM tablosu: Ürün ağaçları. 15 alanın Türkçe açıklaması ve tipi: PP_Product_BOM_ID, BOMType, BOMUse, C_UOM_ID, CopyFrom, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Product_BOM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Product_BOM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PP_Product_BOM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PP_Product_BOM", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Product_BOM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m10">Üretim ve Planlama</a></nav>
+<h1><code>PP_Product_BOM</code> tablosu</h1>
+<p>Ürün ağaçları. iDempiere veritabanında, Üretim ve Planlama modülünde yer alır.</p>
+<p>Birincil anahtar: <code>PP_Product_BOM_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PP_Product_BOM_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>BOMType</code></td><td>Ürün ağacı türü (<code>A</code> güncel, <code>C</code> yapılandırılan ürün, <code>F</code> gelecek, <code>K</code> takım (kit), <code>M</code> bakım, <code>O</code> siparişe üretim, <code>P</code> önceki, <code>R</code> onarım, <code>S</code> önceki, yedek)</td><td>varchar</td></tr>
+<tr><td><code>BOMUse</code></td><td>Ürün ağacı kullanımı (<code>A</code> ana, <code>E</code> mühendislik, <code>M</code> üretim, <code>P</code> planlama, <code>Q</code> kalite)</td><td>varchar</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td>Ölçü birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>CopyFrom</code></td><td>Başka kayıttan kopyalama düğmesi</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Yardım metni</td><td>varchar</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Lot, seri ve özellik kaydı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_ChangeNotice_ID</code></td><td>Değişiklik bildirimi</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>Revision</code></td><td>Revizyon</td><td>varchar</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Geçerlilik başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Geçerlilik bitişi</td><td>timestamp</td></tr>
+<tr><td><code>Value</code></td><td>Arama kodu</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_UOM_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>C_UOM_ID ile eşleşir</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>M_AttributeSetInstance_ID ile eşleşir</td></tr>
+<tr><td><code>M_ChangeNotice_ID</code></td><td><a href="M_ChangeNotice.html"><code>M_ChangeNotice</code></a></td><td>M_ChangeNotice_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="QM_Specification.html"><code>QM_Specification</code></a>, <a href="M_Production.html"><code>M_Production</code></a>, <a href="PP_Product_BOMLine.html"><code>PP_Product_BOMLine</code></a>, <a href="PP_Product_Planning.html"><code>PP_Product_Planning</code></a>, <a href="PP_Order.html"><code>PP_Order</code></a>, <a href="M_ChangeRequest.html"><code>M_ChangeRequest</code></a>, <a href="R_Group.html"><code>R_Group</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/11-uretim.md#pp_product_bom">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PP_Product_BOM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

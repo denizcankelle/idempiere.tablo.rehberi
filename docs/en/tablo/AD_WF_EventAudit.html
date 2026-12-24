@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_WF_EventAudit table: Workflow event history | iDempiere</title>
+<meta name="description" content="iDempiere table AD_WF_EventAudit: Workflow event history. Descriptions and types of its 15 fields: AD_WF_EventAudit_ID, AD_Table_ID, AD_User_ID, AD_WF_Node_ID, AD_WF_Process_ID, AD_WF_Responsible_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_WF_EventAudit.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_WF_EventAudit.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_WF_EventAudit.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_WF_EventAudit", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_WF_EventAudit.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m17">Application Dictionary and Workflow</a></nav>
+<h1><code>AD_WF_EventAudit</code> table</h1>
+<p>Workflow event history. Part of the Application Dictionary and Workflow module in the iDempiere database.</p>
+<p>Primary key: <code>AD_WF_EventAudit_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AD_WF_EventAudit_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Table_ID</code></td><td>Table</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>User/Contact</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WF_Node_ID</code></td><td>Node</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WF_Process_ID</code></td><td>Workflow Process</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WF_Responsible_ID</code></td><td>Workflow Responsible</td><td>numeric (10)</td></tr>
+<tr><td><code>AttributeName</code></td><td>Attribute Name</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>ElapsedTimeMS</code></td><td>Elapsed Time ms</td><td>numeric</td></tr>
+<tr><td><code>EventType</code></td><td>Event Type</td><td>varchar</td></tr>
+<tr><td><code>NewValue</code></td><td>New Value</td><td>varchar</td></tr>
+<tr><td><code>OldValue</code></td><td>Old Value</td><td>varchar</td></tr>
+<tr><td><code>Record_ID</code></td><td>Record ID</td><td>numeric (10)</td></tr>
+<tr><td><code>TextMsg</code></td><td>Text Message</td><td>varchar</td></tr>
+<tr><td><code>WFState</code></td><td>Workflow State (<code>CA</code> aborted, <code>CC</code> completed, <code>CT</code> terminated, <code>ON</code> not started, <code>OR</code> running, <code>OS</code> suspended)</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Table_ID</code></td><td><a href="AD_Table.html"><code>AD_Table</code></a></td><td>matches AD_Table_ID</td></tr>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>matches AD_User_ID</td></tr>
+<tr><td><code>AD_WF_Node_ID</code></td><td><a href="AD_WF_Node.html"><code>AD_WF_Node</code></a></td><td>matches AD_WF_Node_ID</td></tr>
+<tr><td><code>AD_WF_Process_ID</code></td><td><a href="AD_WF_Process.html"><code>AD_WF_Process</code></a></td><td>matches AD_WF_Process_ID</td></tr>
+<tr><td><code>AD_WF_Responsible_ID</code></td><td><a href="AD_WF_Responsible.html"><code>AD_WF_Responsible</code></a></td><td>matches AD_WF_Responsible_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/18-sozluk.md#ad_wf_eventaudit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AD_WF_EventAudit.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

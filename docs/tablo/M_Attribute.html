@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_Attribute tablosu: Ürün özellikleri | iDempiere</title>
+<meta name="description" content="iDempiere M_Attribute tablosu: Ürün özellikleri. 12 alanın Türkçe açıklaması ve tipi: M_Attribute_ID, AD_Reference_ID, AD_Reference_Value_ID, AD_Val_Rule_ID, AttributeValueType, DateFormat.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Attribute.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Attribute.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Attribute.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_Attribute", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Attribute.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m1">Ürün</a></nav>
+<h1><code>M_Attribute</code> tablosu</h1>
+<p>Ürün özellikleri. iDempiere veritabanında, Ürün modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>M_Attribute_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_Attribute_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_ID</code></td><td>Referans</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td>Referans listesi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td>Dinamik doğrulama kuralı</td><td>numeric (10)</td></tr>
+<tr><td><code>AttributeValueType</code></td><td>Özellik değer türü</td><td>varchar</td></tr>
+<tr><td><code>DateFormat</code></td><td>Tarih biçimi</td><td>varchar</td></tr>
+<tr><td><code>DefaultValue</code></td><td>Varsayılan değer kuralı</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Kaydın sahibi olan modül</td><td>varchar</td></tr>
+<tr><td><code>IsInstanceAttribute</code></td><td>Kayıt bazında mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsMandatory</code></td><td>Zorunlu mu?</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_Reference_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>AD_Reference_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>AD_Reference_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td><a href="AD_Val_Rule.html"><code>AD_Val_Rule</code></a></td><td>AD_Val_Rule_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="M_AttributeValue.html"><code>M_AttributeValue</code></a>, <a href="M_AttributeUse.html"><code>M_AttributeUse</code></a>, <a href="M_AttributeInstance.html"><code>M_AttributeInstance</code></a>, <a href="QM_SpecificationLine.html"><code>QM_SpecificationLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/02-urun.md#m_attribute">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_Attribute.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

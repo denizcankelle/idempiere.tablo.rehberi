@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_RMA tablosu: Müşteri ve satıcı iade yetkileri | iDempiere</title>
+<meta name="description" content="iDempiere M_RMA tablosu: Müşteri ve satıcı iade yetkileri. 21 alanın Türkçe açıklaması ve tipi: M_RMA_ID, Amt, C_BPartner_ID, C_Currency_ID, C_DocType_ID, C_Order_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_RMA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_RMA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_RMA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_RMA", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_RMA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Sevkiyat</a></nav>
+<h1><code>M_RMA</code> tablosu</h1>
+<p>Müşteri ve satıcı iade yetkileri. iDempiere veritabanında, Sipariş ve Sevkiyat modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>M_RMA_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_RMA_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>Amt</code></td><td>Tutar</td><td>numeric</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Para birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Belge tipi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Order_ID</code></td><td>Sipariş</td><td>numeric (10)</td></tr>
+<tr><td><code>CreateFrom</code></td><td>Satırları başka kayıttan oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>CreateLinesFrom</code></td><td>Satırları başka kayıttan oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Yapılacak belge işlemi (<code>AP</code> onayla, <code>CL</code> kapat, <code>CO</code> tamamla, <code>IN</code> geçersiz kıl, <code>PO</code> muhasebeleştir, <code>PR</code> hazırla, <code>RA</code> yeni tarihle ters çevir, <code>RC</code> aynı tarihle ters çevir, <code>RE</code> yeniden aç, <code>RJ</code> reddet, <code>VO</code> iptal et, <code>WC</code> tamamlanmayı bekle, <code>XL</code> kilidi aç)</td><td>varchar</td></tr>
+<tr><td><code>DocStatus</code></td><td>Belge durumu (<code>??</code> bilinmiyor, <code>AP</code> onaylandı, <code>CL</code> kapandı, <code>CO</code> tamamlandı, <code>DR</code> taslak, <code>IN</code> geçersiz, <code>IP</code> işlemde, <code>NA</code> onaylanmadı, <code>RE</code> ters çevrildi, <code>VO</code> iptal edildi, <code>WC</code> onay bekliyor, <code>WP</code> ödeme bekliyor)</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>GenerateTo</code></td><td>Belge oluşturma düğmesi</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Yardım metni</td><td>varchar</td></tr>
+<tr><td><code>InOut_ID</code></td><td>Sevkiyat veya mal kabul</td><td>numeric (10)</td></tr>
+<tr><td><code>IsApproved</code></td><td>Onaylandı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsSOTrx</code></td><td>Satış işlemi mi? (<code>Y</code> satış, <code>N</code> alış)</td><td>char (1)</td></tr>
+<tr><td><code>M_RMAType_ID</code></td><td>İade türü</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td>Satış temsilcisi</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>C_Currency_ID ile eşleşir</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>C_DocType_ID ile eşleşir</td></tr>
+<tr><td><code>C_Order_ID</code></td><td><a href="C_Order.html"><code>C_Order</code></a></td><td>C_Order_ID ile eşleşir</td></tr>
+<tr><td><code>InOut_ID</code></td><td><a href="M_InOut.html"><code>M_InOut</code></a></td><td>M_InOut_ID ile eşleşir</td></tr>
+<tr><td><code>M_RMAType_ID</code></td><td><a href="M_RMAType.html"><code>M_RMAType</code></a></td><td>M_RMAType_ID ile eşleşir</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="M_InOut.html"><code>M_InOut</code></a>, <a href="M_RMALine.html"><code>M_RMALine</code></a>, <a href="M_RMATax.html"><code>M_RMATax</code></a>, <a href="C_Invoice.html"><code>C_Invoice</code></a>, <a href="R_Request.html"><code>R_Request</code></a>, <a href="R_RequestAction.html"><code>R_RequestAction</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/05-siparis.md#m_rma">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_RMA.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

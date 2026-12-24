@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_InfoColumn tablosu: Bilgi penceresinin sütunları | iDempiere</title>
+<meta name="description" content="iDempiere AD_InfoColumn tablosu: Bilgi penceresinin sütunları. 23 alanın Türkçe açıklaması ve tipi: AD_InfoColumn_ID, AD_Element_ID, AD_InfoWindow_ID, AD_Reference_ID, AD_Reference_Value_ID, AD_Val_Rule_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_InfoColumn.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_InfoColumn.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_InfoColumn.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_InfoColumn", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_InfoColumn.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m17">Uygulama Sözlüğü ve İş Akışı</a></nav>
+<h1><code>AD_InfoColumn</code> tablosu</h1>
+<p>Bilgi penceresinin sütunları. iDempiere veritabanında, Uygulama Sözlüğü ve İş Akışı modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>AD_InfoColumn_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AD_InfoColumn_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Element_ID</code></td><td>Sistem öğesi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_InfoWindow_ID</code></td><td>Bilgi penceresi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_ID</code></td><td>Referans</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td>Referans listesi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td>Dinamik doğrulama kuralı</td><td>numeric (10)</td></tr>
+<tr><td><code>ColumnName</code></td><td>Sütun adı</td><td>varchar</td></tr>
+<tr><td><code>DefaultValue</code></td><td>Varsayılan değer kuralı</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DisplayLogic</code></td><td>Görüntüleme kuralı</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Kaydın sahibi olan modül</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Yardım metni</td><td>varchar</td></tr>
+<tr><td><code>IsCentrallyMaintained</code></td><td>Merkezden mi yönetiliyor?</td><td>char (1)</td></tr>
+<tr><td><code>IsDisplayed</code></td><td>Gösteriliyor mu?</td><td>char (1)</td></tr>
+<tr><td><code>IsIdentifier</code></td><td>Kaydın görünen adında mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsKey</code></td><td>Anahtar sütun mu?</td><td>char (1)</td></tr>
+<tr><td><code>IsMandatory</code></td><td>Zorunlu mu?</td><td>char (1)</td></tr>
+<tr><td><code>IsRange</code></td><td>Aralık mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsReadOnly</code></td><td>Salt okunur mu?</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>Placeholder</code></td><td>Alan içi ipucu</td><td>varchar</td></tr>
+<tr><td><code>SelectClause</code></td><td>SQL seçimi</td><td>varchar</td></tr>
+<tr><td><code>SeqNo</code></td><td>Sıra</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_Element_ID</code></td><td><a href="AD_Element.html"><code>AD_Element</code></a></td><td>AD_Element_ID ile eşleşir</td></tr>
+<tr><td><code>AD_InfoWindow_ID</code></td><td><a href="AD_InfoWindow.html"><code>AD_InfoWindow</code></a></td><td>AD_InfoWindow_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Reference_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>AD_Reference_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>AD_Reference_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td><a href="AD_Val_Rule.html"><code>AD_Val_Rule</code></a></td><td>AD_Val_Rule_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/18-sozluk.md#ad_infocolumn">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AD_InfoColumn.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

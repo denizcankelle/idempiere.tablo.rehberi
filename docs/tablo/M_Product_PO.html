@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_Product_PO tablosu: Ürünün satıcı bilgileri | iDempiere</title>
+<meta name="description" content="iDempiere M_Product_PO tablosu: Ürünün satıcı bilgileri. 23 alanın Türkçe açıklaması ve tipi: C_BPartner_ID, C_Currency_ID, C_UOM_ID, CostPerOrder, DeliveryTime_Actual, DeliveryTime_Promised.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Product_PO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Product_PO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Product_PO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_Product_PO", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Product_PO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m1">Ürün</a></nav>
+<h1><code>M_Product_PO</code> tablosu</h1>
+<p>Ürünün satıcı bilgileri. iDempiere veritabanında, Ürün modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Para birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td>Ölçü birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>CostPerOrder</code></td><td>Sipariş başına maliyet</td><td>numeric</td></tr>
+<tr><td><code>DeliveryTime_Actual</code></td><td>Gerçekleşen teslim süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>DeliveryTime_Promised</code></td><td>Söz verilen teslim süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>Discontinued</code></td><td>Üretimden kalktı mı?</td><td>char (1)</td></tr>
+<tr><td><code>DiscontinuedAt</code></td><td>Üretimden kalkış tarihi</td><td>timestamp</td></tr>
+<tr><td><code>IsCurrentVendor</code></td><td>Güncel satıcı mı?</td><td>char (1)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>Manufacturer</code></td><td>Üretici</td><td>varchar</td></tr>
+<tr><td><code>Order_Min</code></td><td>En az sipariş miktarı</td><td>numeric</td></tr>
+<tr><td><code>Order_Pack</code></td><td>Sipariş paket miktarı</td><td>numeric</td></tr>
+<tr><td><code>PriceEffective</code></td><td>Fiyatın geçerlilik tarihi</td><td>timestamp</td></tr>
+<tr><td><code>PriceLastInv</code></td><td>Son fatura fiyatı</td><td>numeric</td></tr>
+<tr><td><code>PriceLastPO</code></td><td>Son sipariş fiyatı</td><td>numeric</td></tr>
+<tr><td><code>PriceList</code></td><td>Liste fiyatı</td><td>numeric</td></tr>
+<tr><td><code>PricePO</code></td><td>Alış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>QualityRating</code></td><td>Kalite puanı</td><td>numeric (10)</td></tr>
+<tr><td><code>RoyaltyAmt</code></td><td>Lisans bedeli</td><td>numeric</td></tr>
+<tr><td><code>UPC</code></td><td>Barkod (UPC, EAN)</td><td>varchar</td></tr>
+<tr><td><code>VendorCategory</code></td><td>Carideki kategori</td><td>varchar</td></tr>
+<tr><td><code>VendorProductNo</code></td><td>Carinin ürün kodu</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>C_Currency_ID ile eşleşir</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>C_UOM_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/02-urun.md#m_product_po">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_Product_PO.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

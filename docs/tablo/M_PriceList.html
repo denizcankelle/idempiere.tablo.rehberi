@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_PriceList tablosu: Fiyat listeleri | iDempiere</title>
+<meta name="description" content="iDempiere M_PriceList tablosu: Fiyat listeleri. 11 alanın Türkçe açıklaması ve tipi: M_PriceList_ID, BasePriceList_ID, C_Currency_ID, Description, EnforcePriceLimit, IsDefault.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_PriceList.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_PriceList.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_PriceList.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_PriceList", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_PriceList.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m2">Fiyat ve İskonto</a></nav>
+<h1><code>M_PriceList</code> tablosu</h1>
+<p>Fiyat listeleri. iDempiere veritabanında, Fiyat ve İskonto modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>M_PriceList_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_PriceList_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>BasePriceList_ID</code></td><td>Temel fiyat listesi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Para birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>EnforcePriceLimit</code></td><td>En düşük fiyat uygulansın mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsDefault</code></td><td>Varsayılan mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsMandatory</code></td><td>Zorunlu mu?</td><td>char (1)</td></tr>
+<tr><td><code>IsSOPriceList</code></td><td>Satış fiyat listesi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsTaxIncluded</code></td><td>Fiyata vergi dahil mi?</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>PricePrecision</code></td><td>Fiyat ondalığı</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>C_Currency_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="C_BPartner.html"><code>C_BPartner</code></a>, <a href="C_BP_Group.html"><code>C_BP_Group</code></a>, <a href="M_PriceList_Version.html"><code>M_PriceList_Version</code></a>, <a href="C_Order.html"><code>C_Order</code></a>, <a href="M_Requisition.html"><code>M_Requisition</code></a>, <a href="C_Invoice.html"><code>C_Invoice</code></a>, <a href="C_POS.html"><code>C_POS</code></a>, <a href="M_Forecast.html"><code>M_Forecast</code></a>, <a href="S_TimeExpense.html"><code>S_TimeExpense</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/03-fiyat.md#m_pricelist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_PriceList.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_Distribution table: GL distribution rules | iDempiere</title>
+<meta name="description" content="iDempiere table GL_Distribution: GL distribution rules. Descriptions and types of its 32 fields: GL_Distribution_ID, AD_OrgTrx_ID, A_Asset_ID, Account_ID, C_AcctSchema_ID, C_Activity_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/GL_Distribution.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/GL_Distribution.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/GL_Distribution.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_Distribution", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/GL_Distribution.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m8">Accounting</a></nav>
+<h1><code>GL_Distribution</code> table</h1>
+<p>GL distribution rules. Part of the Accounting module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>GL_Distribution_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>GL_Distribution_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_OrgTrx_ID</code></td><td>Trx Organization</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td>Asset</td><td>numeric (10)</td></tr>
+<tr><td><code>Account_ID</code></td><td>Account</td><td>numeric (10)</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Accounting Schema</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td>Activity</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td>Campaign</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td>Charge</td><td>numeric (10)</td></tr>
+<tr><td><code>C_CostCenter_ID</code></td><td>Cost Center</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Department_ID</code></td><td>Department</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Document Type</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Employee_ID</code></td><td>Employee</td><td>numeric (10)</td></tr>
+<tr><td><code>C_LocFrom_ID</code></td><td>Location From</td><td>numeric (10)</td></tr>
+<tr><td><code>C_LocTo_ID</code></td><td>Location To</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Project_ID</code></td><td>Project</td><td>numeric (10)</td></tr>
+<tr><td><code>C_SalesRegion_ID</code></td><td>Sales Region</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsValid</code></td><td>Valid</td><td>char (1)</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Attribute Set Instance</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td>Warehouse</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>Org_ID</code></td><td>Organization</td><td>numeric (10)</td></tr>
+<tr><td><code>PercentTotal</code></td><td>Total Percent</td><td>numeric</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting Type (<code>A</code> actual, <code>B</code> budget, <code>E</code> commitment, <code>R</code> reservation, <code>S</code> statistical)</td><td>varchar</td></tr>
+<tr><td><code>SeqNo</code></td><td>Sequence</td><td>numeric (10)</td></tr>
+<tr><td><code>User1_ID</code></td><td>User Element List 1</td><td>numeric (10)</td></tr>
+<tr><td><code>User2_ID</code></td><td>User Element List 2</td><td>numeric (10)</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>A_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>matches A_Asset_ID</td></tr>
+<tr><td><code>Account_ID</code></td><td><a href="C_ElementValue.html"><code>C_ElementValue</code></a></td><td>matches C_ElementValue_ID</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>matches C_AcctSchema_ID</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td><a href="C_Activity.html"><code>C_Activity</code></a></td><td>matches C_Activity_ID</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td><a href="C_Campaign.html"><code>C_Campaign</code></a></td><td>matches C_Campaign_ID</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td><a href="C_Charge.html"><code>C_Charge</code></a></td><td>matches C_Charge_ID</td></tr>
+<tr><td><code>C_CostCenter_ID</code></td><td><a href="C_CostCenter.html"><code>C_CostCenter</code></a></td><td>matches C_CostCenter_ID</td></tr>
+<tr><td><code>C_Department_ID</code></td><td><a href="C_Department.html"><code>C_Department</code></a></td><td>matches C_Department_ID</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>matches C_DocType_ID</td></tr>
+<tr><td><code>C_Employee_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>C_LocFrom_ID</code></td><td><a href="C_Location.html"><code>C_Location</code></a></td><td>matches C_Location_ID</td></tr>
+<tr><td><code>C_LocTo_ID</code></td><td><a href="C_Location.html"><code>C_Location</code></a></td><td>matches C_Location_ID</td></tr>
+<tr><td><code>C_Project_ID</code></td><td><a href="C_Project.html"><code>C_Project</code></a></td><td>matches C_Project_ID</td></tr>
+<tr><td><code>C_SalesRegion_ID</code></td><td><a href="C_SalesRegion.html"><code>C_SalesRegion</code></a></td><td>matches C_SalesRegion_ID</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>matches M_AttributeSetInstance_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td><a href="M_Warehouse.html"><code>M_Warehouse</code></a></td><td>matches M_Warehouse_ID</td></tr>
+<tr><td><code>User1_ID</code></td><td><a href="C_ElementValue.html"><code>C_ElementValue</code></a></td><td>matches C_ElementValue_ID</td></tr>
+<tr><td><code>User2_ID</code></td><td><a href="C_ElementValue.html"><code>C_ElementValue</code></a></td><td>matches C_ElementValue_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="GL_DistributionLine.html"><code>GL_DistributionLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/09-muhasebe.md#gl_distribution">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GL_Distribution.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

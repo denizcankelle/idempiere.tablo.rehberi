@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_Cost table: Current cost of a product | iDempiere</title>
+<meta name="description" content="iDempiere table M_Cost: Current cost of a product. Descriptions and types of its 15 fields: C_AcctSchema_ID, CostingMethod, CumulatedAmt, CumulatedQty, CurrentCostPrice, CurrentCostPriceLL.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Cost.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Cost.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Cost.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_Cost", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Cost.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m9">Cost</a></nav>
+<h1><code>M_Cost</code> table</h1>
+<p>Current cost of a product. Part of the Cost module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Accounting Schema</td><td>numeric (10)</td></tr>
+<tr><td><code>CostingMethod</code></td><td>Costing Method (<code>A</code> average PO, <code>F</code> fifo, <code>I</code> average invoice, <code>L</code> lifo, <code>S</code> standard costing, <code>U</code> user defined, <code>i</code> last invoice, <code>p</code> last PO price)</td><td>varchar</td></tr>
+<tr><td><code>CumulatedAmt</code></td><td>Accumulated Amt</td><td>numeric</td></tr>
+<tr><td><code>CumulatedQty</code></td><td>Accumulated Qty</td><td>numeric</td></tr>
+<tr><td><code>CurrentCostPrice</code></td><td>Current Cost Price</td><td>numeric</td></tr>
+<tr><td><code>CurrentCostPriceLL</code></td><td>Current Cost Price Lower Level</td><td>numeric</td></tr>
+<tr><td><code>CurrentQty</code></td><td>Current Quantity</td><td>numeric</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>IsCostFrozen</code></td><td>Cost Frozen</td><td>char (1)</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Attribute Set Instance</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostElement_ID</code></td><td>Cost Element</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td>Cost Type</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>Percent</code></td><td>Percent</td><td>numeric (10)</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>matches C_AcctSchema_ID</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>matches M_AttributeSetInstance_ID</td></tr>
+<tr><td><code>M_CostElement_ID</code></td><td><a href="M_CostElement.html"><code>M_CostElement</code></a></td><td>matches M_CostElement_ID</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td><a href="M_CostType.html"><code>M_CostType</code></a></td><td>matches M_CostType_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/10-maliyet.md#m_cost">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/M_Cost.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

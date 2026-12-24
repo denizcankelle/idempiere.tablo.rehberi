@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A_Asset_Addition table: Asset additions | iDempiere</title>
+<meta name="description" content="iDempiere table A_Asset_Addition: Asset additions. Descriptions and types of its 37 fields: A_Asset_Addition_ID, A_Asset_ID, A_CapvsExp, A_CreateAsset, A_QTY_Current, A_Salvage_Value.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Addition.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/A_Asset_Addition.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Addition.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "A_Asset_Addition", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/A_Asset_Addition.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m11">Fixed Assets</a></nav>
+<h1><code>A_Asset_Addition</code> table</h1>
+<p>Asset additions. Part of the Fixed Assets module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>A_Asset_Addition_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>A_Asset_Addition_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td>Asset</td><td>numeric (10)</td></tr>
+<tr><td><code>A_CapvsExp</code></td><td>Capital/Expense</td><td>varchar</td></tr>
+<tr><td><code>A_CreateAsset</code></td><td>Create Asset</td><td>char (1)</td></tr>
+<tr><td><code>A_QTY_Current</code></td><td>Current Quantity</td><td>numeric</td></tr>
+<tr><td><code>A_Salvage_Value</code></td><td>Asset Salvage Value</td><td>numeric</td></tr>
+<tr><td><code>AssetAmtEntered</code></td><td>Entered Amount</td><td>numeric</td></tr>
+<tr><td><code>AssetSourceAmt</code></td><td>Source Amount</td><td>numeric</td></tr>
+<tr><td><code>AssetValueAmt</code></td><td>Asset value</td><td>numeric</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td>Charge</td><td>numeric (10)</td></tr>
+<tr><td><code>C_ConversionType_ID</code></td><td>Currency Type</td><td>numeric (10)</td></tr>
+<tr><td><code>C_CostCenter_ID</code></td><td>Cost Center</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Department_ID</code></td><td>Department</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Document Type</td><td>numeric (10)</td></tr>
+<tr><td><code>C_InvoiceLine_ID</code></td><td>Invoice Line</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td>Invoice</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Project_ID</code></td><td>Project</td><td>numeric (10)</td></tr>
+<tr><td><code>CurrencyRate</code></td><td>Ratio</td><td>numeric</td></tr>
+<tr><td><code>DateAcct</code></td><td>Account Date</td><td>timestamp</td></tr>
+<tr><td><code>DateDoc</code></td><td>Document Date</td><td>timestamp</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Document Action (<code>AP</code> approve, <code>CL</code> close, <code>CO</code> complete, <code>IN</code> invalidate, <code>PO</code> post, <code>PR</code> prepare, <code>RA</code> reverse - accrual, <code>RC</code> reverse - correct, <code>RE</code> re-activate, <code>RJ</code> reject, <code>VO</code> void, <code>WC</code> wait complete, <code>XL</code> unlock)</td><td>varchar</td></tr>
+<tr><td><code>DocStatus</code></td><td>Document Status (<code>??</code> unknown, <code>AP</code> approved, <code>CL</code> closed, <code>CO</code> completed, <code>DR</code> drafted, <code>IN</code> invalid, <code>IP</code> in progress, <code>NA</code> not approved, <code>RE</code> reversed, <code>VO</code> voided, <code>WC</code> waiting confirmation, <code>WP</code> waiting payment)</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Document No</td><td>varchar</td></tr>
+<tr><td><code>GL_JournalBatch_ID</code></td><td>Journal Batch</td><td>numeric (10)</td></tr>
+<tr><td><code>IsApproved</code></td><td>Approved</td><td>char (1)</td></tr>
+<tr><td><code>Line</code></td><td>Line No</td><td>numeric (10)</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Attribute Set Instance</td><td>numeric (10)</td></tr>
+<tr><td><code>M_InOutLine_ID</code></td><td>Shipment/Receipt Line</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Locator_ID</code></td><td>Locator</td><td>numeric (10)</td></tr>
+<tr><td><code>M_MatchInv_ID</code></td><td>Match Invoice</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>Posted</code></td><td>Posted</td><td>char (1)</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting Type (<code>A</code> actual, <code>B</code> budget, <code>E</code> commitment, <code>R</code> reservation, <code>S</code> statistical)</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+<tr><td><code>ProcessedOn</code></td><td>Processed On</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>A_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>matches A_Asset_ID</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td><a href="C_Charge.html"><code>C_Charge</code></a></td><td>matches C_Charge_ID</td></tr>
+<tr><td><code>C_ConversionType_ID</code></td><td><a href="C_ConversionType.html"><code>C_ConversionType</code></a></td><td>matches C_ConversionType_ID</td></tr>
+<tr><td><code>C_CostCenter_ID</code></td><td><a href="C_CostCenter.html"><code>C_CostCenter</code></a></td><td>matches C_CostCenter_ID</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+<tr><td><code>C_Department_ID</code></td><td><a href="C_Department.html"><code>C_Department</code></a></td><td>matches C_Department_ID</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>matches C_DocType_ID</td></tr>
+<tr><td><code>C_InvoiceLine_ID</code></td><td><a href="C_InvoiceLine.html"><code>C_InvoiceLine</code></a></td><td>matches C_InvoiceLine_ID</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td><a href="C_Invoice.html"><code>C_Invoice</code></a></td><td>matches C_Invoice_ID</td></tr>
+<tr><td><code>C_Project_ID</code></td><td><a href="C_Project.html"><code>C_Project</code></a></td><td>matches C_Project_ID</td></tr>
+<tr><td><code>GL_JournalBatch_ID</code></td><td><a href="GL_JournalBatch.html"><code>GL_JournalBatch</code></a></td><td>matches GL_JournalBatch_ID</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>matches M_AttributeSetInstance_ID</td></tr>
+<tr><td><code>M_InOutLine_ID</code></td><td><a href="M_InOutLine.html"><code>M_InOutLine</code></a></td><td>matches M_InOutLine_ID</td></tr>
+<tr><td><code>M_Locator_ID</code></td><td><a href="M_Locator.html"><code>M_Locator</code></a></td><td>matches M_Locator_ID</td></tr>
+<tr><td><code>M_MatchInv_ID</code></td><td><a href="M_MatchInv.html"><code>M_MatchInv</code></a></td><td>matches M_MatchInv_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="A_Asset_Change.html"><code>A_Asset_Change</code></a>, <a href="A_Depreciation_Exp.html"><code>A_Depreciation_Exp</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/12-varlik.md#a_asset_addition">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/A_Asset_Addition.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

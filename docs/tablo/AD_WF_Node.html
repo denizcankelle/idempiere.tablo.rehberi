@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_WF_Node tablosu: İş akışı adımları ve rota operasyonları | iDempiere</title>
+<meta name="description" content="iDempiere AD_WF_Node tablosu: İş akışı adımları ve rota operasyonları. 44 alanın Türkçe açıklaması ve tipi: AD_WF_Node_ID, AD_Column_ID, AD_CtxHelp_ID, AD_Form_ID, AD_Image_ID, AD_InfoWindow_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_WF_Node.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_WF_Node.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_WF_Node.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_WF_Node", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_WF_Node.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m17">Uygulama Sözlüğü ve İş Akışı</a></nav>
+<h1><code>AD_WF_Node</code> tablosu</h1>
+<p>İş akışı adımları ve rota operasyonları. iDempiere veritabanında, Uygulama Sözlüğü ve İş Akışı modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>AD_WF_Node_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AD_WF_Node_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Column_ID</code></td><td>Sütun</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_CtxHelp_ID</code></td><td>Yardım konusu</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Form_ID</code></td><td>Özel form</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Image_ID</code></td><td>Resim</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_InfoWindow_ID</code></td><td>Bilgi penceresi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Process_ID</code></td><td>İşlem veya rapor</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Task_ID</code></td><td>İşletim sistemi görevi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_WF_Responsible_ID</code></td><td>İş akışı sorumlusu</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Window_ID</code></td><td>Pencere</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Workflow_ID</code></td><td>İş akışı</td><td>numeric (10)</td></tr>
+<tr><td><code>Action</code></td><td>İşlem</td><td>varchar</td></tr>
+<tr><td><code>AttributeName</code></td><td>Özellik adı</td><td>varchar</td></tr>
+<tr><td><code>AttributeValue</code></td><td>Özellik değeri</td><td>varchar</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>Cost</code></td><td>Maliyet</td><td>numeric</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Yapılacak belge işlemi (<code>AP</code> onayla, <code>CL</code> kapat, <code>CO</code> tamamla, <code>IN</code> geçersiz kıl, <code>PO</code> muhasebeleştir, <code>PR</code> hazırla, <code>RA</code> yeni tarihle ters çevir, <code>RC</code> aynı tarihle ters çevir, <code>RE</code> yeniden aç, <code>RJ</code> reddet, <code>VO</code> iptal et, <code>WC</code> tamamlanmayı bekle, <code>XL</code> kilidi aç)</td><td>varchar</td></tr>
+<tr><td><code>Duration</code></td><td>Süre</td><td>numeric (10)</td></tr>
+<tr><td><code>EMail</code></td><td>E-posta adresi</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Kaydın sahibi olan modül</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Yardım metni</td><td>varchar</td></tr>
+<tr><td><code>IsCentrallyMaintained</code></td><td>Merkezden mi yönetiliyor?</td><td>char (1)</td></tr>
+<tr><td><code>IsMilestone</code></td><td>Kilometre taşı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsSubcontracting</code></td><td>Fason mu?</td><td>char (1)</td></tr>
+<tr><td><code>Limit</code></td><td>Süre sınırı</td><td>numeric (10)</td></tr>
+<tr><td><code>MovingTime</code></td><td>Taşıma süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>OverlapUnits</code></td><td>Örtüşen birim</td><td>numeric (10)</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik</td><td>numeric (10)</td></tr>
+<tr><td><code>QueuingTime</code></td><td>Kuyruk süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>R_MailText_ID</code></td><td>E-posta şablonu</td><td>numeric (10)</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td>Kaynak</td><td>numeric (10)</td></tr>
+<tr><td><code>SetupTime</code></td><td>Hazırlık süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>UnitsCycles</code></td><td>Çevrim başına birim</td><td>numeric</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Geçerlilik başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Geçerlilik bitişi</td><td>timestamp</td></tr>
+<tr><td><code>Value</code></td><td>Arama kodu</td><td>varchar</td></tr>
+<tr><td><code>WaitingTime</code></td><td>Bekleme süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>Workflow_ID</code></td><td>İş akışı</td><td>numeric (10)</td></tr>
+<tr><td><code>WorkingTime</code></td><td>Çalışma süresi</td><td>numeric (10)</td></tr>
+<tr><td><code>XPosition</code></td><td>Yatay konum</td><td>numeric (10)</td></tr>
+<tr><td><code>YPosition</code></td><td>Dikey konum</td><td>numeric (10)</td></tr>
+<tr><td><code>Yield</code></td><td>Verim yüzdesi</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_Column_ID</code></td><td><a href="AD_Column.html"><code>AD_Column</code></a></td><td>AD_Column_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Form_ID</code></td><td><a href="AD_Form.html"><code>AD_Form</code></a></td><td>AD_Form_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Image_ID</code></td><td><a href="AD_Image.html"><code>AD_Image</code></a></td><td>AD_Image_ID ile eşleşir</td></tr>
+<tr><td><code>AD_InfoWindow_ID</code></td><td><a href="AD_InfoWindow.html"><code>AD_InfoWindow</code></a></td><td>AD_InfoWindow_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Process_ID</code></td><td><a href="AD_Process.html"><code>AD_Process</code></a></td><td>AD_Process_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Task_ID</code></td><td><a href="AD_Task.html"><code>AD_Task</code></a></td><td>AD_Task_ID ile eşleşir</td></tr>
+<tr><td><code>AD_WF_Responsible_ID</code></td><td><a href="AD_WF_Responsible.html"><code>AD_WF_Responsible</code></a></td><td>AD_WF_Responsible_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Window_ID</code></td><td><a href="AD_Window.html"><code>AD_Window</code></a></td><td>AD_Window_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Workflow_ID</code></td><td><a href="AD_Workflow.html"><code>AD_Workflow</code></a></td><td>AD_Workflow_ID ile eşleşir</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>R_MailText_ID</code></td><td><a href="R_MailText.html"><code>R_MailText</code></a></td><td>R_MailText_ID ile eşleşir</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td><a href="S_Resource.html"><code>S_Resource</code></a></td><td>S_Resource_ID ile eşleşir</td></tr>
+<tr><td><code>Workflow_ID</code></td><td><a href="AD_Workflow.html"><code>AD_Workflow</code></a></td><td>AD_Workflow_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PP_Order_Workflow.html"><code>PP_Order_Workflow</code></a>, <a href="PP_Order_Node.html"><code>PP_Order_Node</code></a>, <a href="PP_Order_NodeNext.html"><code>PP_Order_NodeNext</code></a>, <a href="PP_WF_Node_Product.html"><code>PP_WF_Node_Product</code></a>, <a href="PP_WF_Node_Asset.html"><code>PP_WF_Node_Asset</code></a>, <a href="AD_Workflow.html"><code>AD_Workflow</code></a>, <a href="AD_WF_NodeNext.html"><code>AD_WF_NodeNext</code></a>, <a href="AD_WF_Activity.html"><code>AD_WF_Activity</code></a>, <a href="AD_WF_EventAudit.html"><code>AD_WF_EventAudit</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/18-sozluk.md#ad_wf_node">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AD_WF_Node.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

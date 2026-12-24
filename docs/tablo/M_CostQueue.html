@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_CostQueue tablosu: FIFO ve LIFO maliyet kuyruğu | iDempiere</title>
+<meta name="description" content="iDempiere M_CostQueue tablosu: FIFO ve LIFO maliyet kuyruğu. 8 alanın Türkçe açıklaması ve tipi: M_CostQueue_ID, C_AcctSchema_ID, CurrentCostPrice, CurrentQty, M_AttributeSetInstance_ID, M_CostElement_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_CostQueue.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_CostQueue.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_CostQueue.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_CostQueue", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_CostQueue.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m9">Maliyet</a></nav>
+<h1><code>M_CostQueue</code> tablosu</h1>
+<p>FIFO ve LIFO maliyet kuyruğu. iDempiere veritabanında, Maliyet modülünde yer alır.</p>
+<p>Birincil anahtar: <code>M_CostQueue_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_CostQueue_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Muhasebe şeması</td><td>numeric (10)</td></tr>
+<tr><td><code>CurrentCostPrice</code></td><td>Güncel maliyet</td><td>numeric</td></tr>
+<tr><td><code>CurrentQty</code></td><td>Güncel miktar</td><td>numeric</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Lot, seri ve özellik kaydı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostElement_ID</code></td><td>Maliyet unsuru</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td>Maliyet türü</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>C_AcctSchema_ID ile eşleşir</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>M_AttributeSetInstance_ID ile eşleşir</td></tr>
+<tr><td><code>M_CostElement_ID</code></td><td><a href="M_CostElement.html"><code>M_CostElement</code></a></td><td>M_CostElement_ID ile eşleşir</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td><a href="M_CostType.html"><code>M_CostType</code></a></td><td>M_CostType_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/10-maliyet.md#m_costqueue">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_CostQueue.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

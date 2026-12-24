@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_AcctSchema table: Accounting schemas | iDempiere</title>
+<meta name="description" content="iDempiere table C_AcctSchema: Accounting schemas. Descriptions and types of its 21 fields: C_AcctSchema_ID, AutoPeriodControl, BackDateDay, C_Currency_ID, C_Period_ID, CostingLevel.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_AcctSchema.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_AcctSchema.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_AcctSchema.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_AcctSchema", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_AcctSchema.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m8">Accounting</a></nav>
+<h1><code>C_AcctSchema</code> table</h1>
+<p>Accounting schemas. Part of the Accounting module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>C_AcctSchema_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AutoPeriodControl</code></td><td>Automatic Period Control</td><td>char (1)</td></tr>
+<tr><td><code>BackDateDay</code></td><td>Back-Date Days</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Period_ID</code></td><td>Period</td><td>numeric (10)</td></tr>
+<tr><td><code>CostingLevel</code></td><td>Costing Level</td><td>varchar</td></tr>
+<tr><td><code>CostingMethod</code></td><td>Costing Method (<code>A</code> average PO, <code>F</code> fifo, <code>I</code> average invoice, <code>L</code> lifo, <code>S</code> standard costing, <code>U</code> user defined, <code>i</code> last invoice, <code>p</code> last PO price)</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>EndDate</code></td><td>End Date</td><td>timestamp</td></tr>
+<tr><td><code>GAAP</code></td><td>GAAP</td><td>varchar</td></tr>
+<tr><td><code>IsAccrual</code></td><td>Accrual</td><td>char (1)</td></tr>
+<tr><td><code>IsAllowNegativePosting</code></td><td>Allow Negative Posting</td><td>char (1)</td></tr>
+<tr><td><code>IsDiscountCorrectsTax</code></td><td>Correct tax for Discounts/Charges</td><td>char (1)</td></tr>
+<tr><td><code>IsPostServices</code></td><td>Post Services Separately</td><td>char (1)</td></tr>
+<tr><td><code>IsTradeDiscountPosted</code></td><td>Post Trade Discount</td><td>char (1)</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td>Cost Type</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>Period_OpenFuture</code></td><td>Future Days</td><td>numeric (10)</td></tr>
+<tr><td><code>Period_OpenHistory</code></td><td>History Days</td><td>numeric (10)</td></tr>
+<tr><td><code>Separator</code></td><td>Element Separator</td><td>varchar</td></tr>
+<tr><td><code>StartDate</code></td><td>Start Date</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+<tr><td><code>C_Period_ID</code></td><td><a href="C_Period.html"><code>C_Period</code></a></td><td>matches C_Period_ID</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td><a href="M_CostType.html"><code>M_CostType</code></a></td><td>matches M_CostType_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="C_BP_Group_Acct.html"><code>C_BP_Group_Acct</code></a>, <a href="C_BP_Customer_Acct.html"><code>C_BP_Customer_Acct</code></a>, <a href="C_BP_Vendor_Acct.html"><code>C_BP_Vendor_Acct</code></a>, <a href="C_BP_Employee_Acct.html"><code>C_BP_Employee_Acct</code></a>, <a href="C_InterOrg_Acct.html"><code>C_InterOrg_Acct</code></a>, <a href="M_Product_Category_Acct.html"><code>M_Product_Category_Acct</code></a>, <a href="M_Product_Acct.html"><code>M_Product_Acct</code></a>, <a href="M_Warehouse_Acct.html"><code>M_Warehouse_Acct</code></a>, <a href="C_Tax_Acct.html"><code>C_Tax_Acct</code></a>, <a href="C_TaxDeclarationAcct.html"><code>C_TaxDeclarationAcct</code></a>, <a href="C_Withholding_Acct.html"><code>C_Withholding_Acct</code></a>, <a href="C_Charge_Acct.html"><code>C_Charge_Acct</code></a>, <a href="C_RevenueRecognition_Plan.html"><code>C_RevenueRecognition_Plan</code></a>, <a href="C_BankAccount_Acct.html"><code>C_BankAccount_Acct</code></a>, <a href="C_CashBook_Acct.html"><code>C_CashBook_Acct</code></a>, <a href="Fact_Acct.html"><code>Fact_Acct</code></a>, <a href="Fact_Acct_Summary.html"><code>Fact_Acct_Summary</code></a>, <a href="C_ValidCombination.html"><code>C_ValidCombination</code></a>, <a href="C_AcctSchema_Element.html"><code>C_AcctSchema_Element</code></a>, <a href="C_AcctSchema_GL.html"><code>C_AcctSchema_GL</code></a>, <a href="C_AcctSchema_Default.html"><code>C_AcctSchema_Default</code></a>, <a href="C_AcctProcessor.html"><code>C_AcctProcessor</code></a>, <a href="GL_Journal.html"><code>GL_Journal</code></a>, <a href="GL_JournalGenerator.html"><code>GL_JournalGenerator</code></a>, <a href="GL_BudgetControl.html"><code>GL_BudgetControl</code></a>, <a href="GL_Fund.html"><code>GL_Fund</code></a>, <a href="GL_Distribution.html"><code>GL_Distribution</code></a>, <a href="C_Currency_Acct.html"><code>C_Currency_Acct</code></a>, <a href="M_Cost.html"><code>M_Cost</code></a>, <a href="M_CostDetail.html"><code>M_CostDetail</code></a>, <a href="M_CostQueue.html"><code>M_CostQueue</code></a>, <a href="PP_Order_Cost.html"><code>PP_Order_Cost</code></a>, <a href="A_Asset_Acct.html"><code>A_Asset_Acct</code></a>, <a href="A_Asset_Group_Acct.html"><code>A_Asset_Group_Acct</code></a>, <a href="A_Asset_Change.html"><code>A_Asset_Change</code></a>, <a href="A_Asset_Transfer.html"><code>A_Asset_Transfer</code></a>, <a href="A_Asset_Reval_Entry.html"><code>A_Asset_Reval_Entry</code></a>, <a href="A_Depreciation_Workfile.html"><code>A_Depreciation_Workfile</code></a>, <a href="A_Depreciation_Exp.html"><code>A_Depreciation_Exp</code></a>, <a href="A_Depreciation_Entry.html"><code>A_Depreciation_Entry</code></a>, <a href="A_FundingMode_Acct.html"><code>A_FundingMode_Acct</code></a>, <a href="C_Project_Acct.html"><code>C_Project_Acct</code></a>, <a href="HR_Concept_Acct.html"><code>HR_Concept_Acct</code></a>, <a href="PA_Report.html"><code>PA_Report</code></a>, <a href="PA_Ratio.html"><code>PA_Ratio</code></a>, <a href="AD_ClientInfo.html"><code>AD_ClientInfo</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/09-muhasebe.md#c_acctschema">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/C_AcctSchema.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

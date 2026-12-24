@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_Measure table: Performance measures | iDempiere</title>
+<meta name="description" content="iDempiere table PA_Measure: Performance measures. Descriptions and types of its 12 fields: PA_Measure_ID, C_ProjectType_ID, Description, ManualNote, MeasureDataType, MeasureType.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PA_Measure.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PA_Measure.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PA_Measure.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_Measure", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PA_Measure.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m15">Financial Reports and Goals</a></nav>
+<h1><code>PA_Measure</code> table</h1>
+<p>Performance measures. Part of the Financial Reports and Goals module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>PA_Measure_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PA_Measure_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_ProjectType_ID</code></td><td>Project Type</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>ManualNote</code></td><td>Note</td><td>varchar</td></tr>
+<tr><td><code>MeasureDataType</code></td><td>Measure Data Type</td><td>varchar</td></tr>
+<tr><td><code>MeasureType</code></td><td>Measure Type</td><td>varchar</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PA_Benchmark_ID</code></td><td>Benchmark</td><td>numeric (10)</td></tr>
+<tr><td><code>PA_Hierarchy_ID</code></td><td>Reporting Hierarchy</td><td>numeric (10)</td></tr>
+<tr><td><code>PA_MeasureCalc_ID</code></td><td>Measure Calculation</td><td>numeric (10)</td></tr>
+<tr><td><code>PA_Ratio_ID</code></td><td>Ratio</td><td>numeric (10)</td></tr>
+<tr><td><code>R_RequestType_ID</code></td><td>Request Type</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_ProjectType_ID</code></td><td><a href="C_ProjectType.html"><code>C_ProjectType</code></a></td><td>matches C_ProjectType_ID</td></tr>
+<tr><td><code>PA_Benchmark_ID</code></td><td><a href="PA_Benchmark.html"><code>PA_Benchmark</code></a></td><td>matches PA_Benchmark_ID</td></tr>
+<tr><td><code>PA_Hierarchy_ID</code></td><td><a href="PA_Hierarchy.html"><code>PA_Hierarchy</code></a></td><td>matches PA_Hierarchy_ID</td></tr>
+<tr><td><code>PA_MeasureCalc_ID</code></td><td><a href="PA_MeasureCalc.html"><code>PA_MeasureCalc</code></a></td><td>matches PA_MeasureCalc_ID</td></tr>
+<tr><td><code>PA_Ratio_ID</code></td><td><a href="PA_Ratio.html"><code>PA_Ratio</code></a></td><td>matches PA_Ratio_ID</td></tr>
+<tr><td><code>R_RequestType_ID</code></td><td><a href="R_RequestType.html"><code>R_RequestType</code></a></td><td>matches R_RequestType_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PA_Goal.html"><code>PA_Goal</code></a>, <a href="PA_Achievement.html"><code>PA_Achievement</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/16-rapor.md#pa_measure">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA_Measure.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

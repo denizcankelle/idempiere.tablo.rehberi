@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_MovementLineConfirm table: Move confirmation lines | iDempiere</title>
+<meta name="description" content="iDempiere table M_MovementLineConfirm: Move confirmation lines. Descriptions and types of its 10 fields: M_MovementLineConfirm_ID, ConfirmedQty, Description, DifferenceQty, M_InventoryLine_ID, M_MovementConfirm_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_MovementLineConfirm.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_MovementLineConfirm.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_MovementLineConfirm.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_MovementLineConfirm", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_MovementLineConfirm.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m3">Stock and Warehouses</a></nav>
+<h1><code>M_MovementLineConfirm</code> table</h1>
+<p>Move confirmation lines. Part of the Stock and Warehouses module in the iDempiere database.</p>
+<p>Primary key: <code>M_MovementLineConfirm_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>M_MovementLineConfirm_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>ConfirmedQty</code></td><td>Confirmed Quantity</td><td>numeric</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DifferenceQty</code></td><td>Difference</td><td>numeric</td></tr>
+<tr><td><code>M_InventoryLine_ID</code></td><td>Phys.Inventory Line</td><td>numeric (10)</td></tr>
+<tr><td><code>M_MovementConfirm_ID</code></td><td>Move Confirm</td><td>numeric (10)</td></tr>
+<tr><td><code>M_MovementLine_ID</code></td><td>Move Line</td><td>numeric (10)</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+<tr><td><code>ScrappedQty</code></td><td>Scrapped Quantity</td><td>numeric</td></tr>
+<tr><td><code>TargetQty</code></td><td>Target Quantity</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>M_InventoryLine_ID</code></td><td><a href="M_InventoryLine.html"><code>M_InventoryLine</code></a></td><td>matches M_InventoryLine_ID</td></tr>
+<tr><td><code>M_MovementConfirm_ID</code></td><td><a href="M_MovementConfirm.html"><code>M_MovementConfirm</code></a></td><td>matches M_MovementConfirm_ID</td></tr>
+<tr><td><code>M_MovementLine_ID</code></td><td><a href="M_MovementLine.html"><code>M_MovementLine</code></a></td><td>matches M_MovementLine_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/04-stok.md#m_movementlineconfirm">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/M_MovementLineConfirm.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

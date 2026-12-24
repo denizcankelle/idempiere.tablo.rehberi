@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_PaySelectionCheck tablosu: Hazırlanan çek ve ödemeler | iDempiere</title>
+<meta name="description" content="iDempiere C_PaySelectionCheck tablosu: Hazırlanan çek ve ödemeler. 14 alanın Türkçe açıklaması ve tipi: C_PaySelectionCheck_ID, C_BP_BankAccount_ID, C_BPartner_ID, C_PaySelection_ID, C_Payment_ID, DiscountAmt.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_PaySelectionCheck.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_PaySelectionCheck.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_PaySelectionCheck.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_PaySelectionCheck", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_PaySelectionCheck.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m7">Ödeme, Banka ve Kasa</a></nav>
+<h1><code>C_PaySelectionCheck</code> tablosu</h1>
+<p>Hazırlanan çek ve ödemeler. iDempiere veritabanında, Ödeme, Banka ve Kasa modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>C_PaySelectionCheck_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>C_PaySelectionCheck_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BP_BankAccount_ID</code></td><td>Carinin banka hesabı</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_PaySelection_ID</code></td><td>Ödeme seçimi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Payment_ID</code></td><td>Ödeme veya tahsilat</td><td>numeric (10)</td></tr>
+<tr><td><code>DiscountAmt</code></td><td>İskonto tutarı</td><td>numeric</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>IsPrinted</code></td><td>Yazdırıldı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsReceipt</code></td><td>Tahsilat mı? (<code>Y</code> tahsilat, <code>N</code> ödeme)</td><td>char (1)</td></tr>
+<tr><td><code>PayAmt</code></td><td>Ödeme tutarı</td><td>numeric</td></tr>
+<tr><td><code>PaymentRule</code></td><td>Ödeme şekli (<code>B</code> nakit, <code>D</code> otomatik tahsilat, <code>K</code> kredi kartı, <code>M</code> karma POS ödemesi, <code>P</code> veresiye (vadeli), <code>S</code> çek, <code>T</code> havale)</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric (10)</td></tr>
+<tr><td><code>WriteOffAmt</code></td><td>Silinen (küçük fark) tutar</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_BP_BankAccount_ID</code></td><td><a href="C_BP_BankAccount.html"><code>C_BP_BankAccount</code></a></td><td>C_BP_BankAccount_ID ile eşleşir</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_PaySelection_ID</code></td><td><a href="C_PaySelection.html"><code>C_PaySelection</code></a></td><td>C_PaySelection_ID ile eşleşir</td></tr>
+<tr><td><code>C_Payment_ID</code></td><td><a href="C_Payment.html"><code>C_Payment</code></a></td><td>C_Payment_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="C_PaySelectionLine.html"><code>C_PaySelectionLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/08-odeme.md#c_payselectioncheck">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/C_PaySelectionCheck.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_Table table: Table definitions | iDempiere</title>
+<meta name="description" content="iDempiere table AD_Table: Table definitions. Descriptions and types of its 16 fields: AD_Table_ID, AD_Val_Rule_ID, AD_Window_ID, AccessLevel, Description, EntityType.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Table.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Table.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Table.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_Table", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Table.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m17">Application Dictionary and Workflow</a></nav>
+<h1><code>AD_Table</code> table</h1>
+<p>Table definitions. Part of the Application Dictionary and Workflow module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>AD_Table_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AD_Table_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td>Dynamic Validation</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Window_ID</code></td><td>Window</td><td>numeric (10)</td></tr>
+<tr><td><code>AccessLevel</code></td><td>Data Access Level (<code>1</code> organization, <code>2</code> client only, <code>3</code> Client+Organization, <code>4</code> system only, <code>6</code> System+Client, <code>7</code> all)</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Entity Type</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsCentrallyMaintained</code></td><td>Centrally maintained</td><td>char (1)</td></tr>
+<tr><td><code>IsChangeLog</code></td><td>Maintain Change Log</td><td>char (1)</td></tr>
+<tr><td><code>IsDeleteable</code></td><td>Records deletable</td><td>char (1)</td></tr>
+<tr><td><code>IsHighVolume</code></td><td>High Volume</td><td>char (1)</td></tr>
+<tr><td><code>IsView</code></td><td>View</td><td>char (1)</td></tr>
+<tr><td><code>LoadSeq</code></td><td>Sequence</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PO_Window_ID</code></td><td>PO Window</td><td>numeric (10)</td></tr>
+<tr><td><code>TableName</code></td><td>DB Table Name</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Val_Rule_ID</code></td><td><a href="AD_Val_Rule.html"><code>AD_Val_Rule</code></a></td><td>matches AD_Val_Rule_ID</td></tr>
+<tr><td><code>AD_Window_ID</code></td><td><a href="AD_Window.html"><code>AD_Window</code></a></td><td>matches AD_Window_ID</td></tr>
+<tr><td><code>PO_Window_ID</code></td><td><a href="AD_Window.html"><code>AD_Window</code></a></td><td>matches AD_Window_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="M_StorageReservationLog.html"><code>M_StorageReservationLog</code></a>, <a href="Fact_Acct.html"><code>Fact_Acct</code></a>, <a href="C_AcctProcessor.html"><code>C_AcctProcessor</code></a>, <a href="PP_Order_Workflow.html"><code>PP_Order_Workflow</code></a>, <a href="R_Request.html"><code>R_Request</code></a>, <a href="PA_MeasureCalc.html"><code>PA_MeasureCalc</code></a>, <a href="PA_SLA_Measure.html"><code>PA_SLA_Measure</code></a>, <a href="AD_UserQuery.html"><code>AD_UserQuery</code></a>, <a href="AD_Table_Access.html"><code>AD_Table_Access</code></a>, <a href="AD_Record_Access.html"><code>AD_Record_Access</code></a>, <a href="AD_Private_Access.html"><code>AD_Private_Access</code></a>, <a href="AD_AccessLog.html"><code>AD_AccessLog</code></a>, <a href="AD_ChangeLog.html"><code>AD_ChangeLog</code></a>, <a href="AD_Sequence_Audit.html"><code>AD_Sequence_Audit</code></a>, <a href="AD_Archive.html"><code>AD_Archive</code></a>, <a href="AD_Attachment.html"><code>AD_Attachment</code></a>, <a href="AD_Note.html"><code>AD_Note</code></a>, <a href="AD_RecentItem.html"><code>AD_RecentItem</code></a>, <a href="AD_LabelAssignment.html"><code>AD_LabelAssignment</code></a>, <a href="AD_Attribute.html"><code>AD_Attribute</code></a>, <a href="AD_AlertRule.html"><code>AD_AlertRule</code></a>, <a href="AD_Scheduler.html"><code>AD_Scheduler</code></a>, <a href="AD_Column.html"><code>AD_Column</code></a>, <a href="AD_Ref_Table.html"><code>AD_Ref_Table</code></a>, <a href="AD_Tab.html"><code>AD_Tab</code></a>, <a href="AD_InfoWindow.html"><code>AD_InfoWindow</code></a>, <a href="AD_Tree.html"><code>AD_Tree</code></a>, <a href="AD_PInstance.html"><code>AD_PInstance</code></a>, <a href="AD_PInstance_Log.html"><code>AD_PInstance_Log</code></a>, <a href="AD_PrintFormat.html"><code>AD_PrintFormat</code></a>, <a href="AD_ReportView.html"><code>AD_ReportView</code></a>, <a href="AD_ImpFormat.html"><code>AD_ImpFormat</code></a>, <a href="AD_Workflow.html"><code>AD_Workflow</code></a>, <a href="AD_WF_Process.html"><code>AD_WF_Process</code></a>, <a href="AD_WF_Activity.html"><code>AD_WF_Activity</code></a>, <a href="AD_WF_EventAudit.html"><code>AD_WF_EventAudit</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/18-sozluk.md#ad_table">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AD_Table.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

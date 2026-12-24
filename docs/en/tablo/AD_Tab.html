@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_Tab table: Window tabs | iDempiere</title>
+<meta name="description" content="iDempiere table AD_Tab: Window tabs. Descriptions and types of its 20 fields: AD_Tab_ID, AD_Column_ID, AD_CtxHelp_ID, AD_Image_ID, AD_Process_ID, AD_Table_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Tab.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Tab.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Tab.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_Tab", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Tab.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m17">Application Dictionary and Workflow</a></nav>
+<h1><code>AD_Tab</code> table</h1>
+<p>Window tabs. Part of the Application Dictionary and Workflow module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>AD_Tab_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AD_Tab_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Column_ID</code></td><td>Column</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_CtxHelp_ID</code></td><td>Context Help</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Image_ID</code></td><td>Image</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Process_ID</code></td><td>Process</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Table_ID</code></td><td>Table</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Window_ID</code></td><td>Window</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DisplayLogic</code></td><td>Display Logic</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Entity Type</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsHighVolume</code></td><td>High Volume (<code>N</code> no, <code>Y</code> yes)</td><td>varchar</td></tr>
+<tr><td><code>IsReadOnly</code></td><td>Read Only</td><td>char (1)</td></tr>
+<tr><td><code>MaxQueryRecords</code></td><td>Max Query Records</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>OrderByClause</code></td><td>Sql ORDER BY</td><td>varchar</td></tr>
+<tr><td><code>ReadOnlyLogic</code></td><td>Read Only Logic</td><td>varchar</td></tr>
+<tr><td><code>SeqNo</code></td><td>Sequence</td><td>numeric (10)</td></tr>
+<tr><td><code>TabLevel</code></td><td>Tab Level</td><td>numeric (10)</td></tr>
+<tr><td><code>WhereClause</code></td><td>Sql WHERE</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Column_ID</code></td><td><a href="AD_Column.html"><code>AD_Column</code></a></td><td>matches AD_Column_ID</td></tr>
+<tr><td><code>AD_Image_ID</code></td><td><a href="AD_Image.html"><code>AD_Image</code></a></td><td>matches AD_Image_ID</td></tr>
+<tr><td><code>AD_Process_ID</code></td><td><a href="AD_Process.html"><code>AD_Process</code></a></td><td>matches AD_Process_ID</td></tr>
+<tr><td><code>AD_Table_ID</code></td><td><a href="AD_Table.html"><code>AD_Table</code></a></td><td>matches AD_Table_ID</td></tr>
+<tr><td><code>AD_Window_ID</code></td><td><a href="AD_Window.html"><code>AD_Window</code></a></td><td>matches AD_Window_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AD_UserQuery.html"><code>AD_UserQuery</code></a>, <a href="AD_RecentItem.html"><code>AD_RecentItem</code></a>, <a href="AD_Field.html"><code>AD_Field</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/18-sozluk.md#ad_tab">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AD_Tab.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
