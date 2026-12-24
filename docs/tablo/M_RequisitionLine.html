@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_RequisitionLine tablosu: Satınalma talebi satırları | iDempiere</title>
+<meta name="description" content="iDempiere M_RequisitionLine tablosu: Satınalma talebi satırları. 13 alanın Türkçe açıklaması ve tipi: M_RequisitionLine_ID, C_BPartner_ID, C_Charge_ID, C_OrderLine_ID, C_UOM_ID, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_RequisitionLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_RequisitionLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_RequisitionLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_RequisitionLine", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_RequisitionLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satınalma ve Teklif İsteği</a></nav>
+<h1><code>M_RequisitionLine</code> tablosu</h1>
+<p>Satınalma talebi satırları. iDempiere veritabanında, Satınalma ve Teklif İsteği modülünde yer alır.</p>
+<p>Birincil anahtar: <code>M_RequisitionLine_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_RequisitionLine_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td>Masraf kalemi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_OrderLine_ID</code></td><td>Sipariş satırı</td><td>numeric (10)</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td>Ölçü birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>Line</code></td><td>Satır numarası</td><td>numeric (10)</td></tr>
+<tr><td><code>LineNetAmt</code></td><td>Satır tutarı</td><td>numeric</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Lot, seri ve özellik kaydı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Requisition_ID</code></td><td>Satınalma talebi</td><td>numeric (10)</td></tr>
+<tr><td><code>PriceActual</code></td><td>Birim fiyat</td><td>numeric</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_Charge_ID</code></td><td><a href="C_Charge.html"><code>C_Charge</code></a></td><td>C_Charge_ID ile eşleşir</td></tr>
+<tr><td><code>C_OrderLine_ID</code></td><td><a href="C_OrderLine.html"><code>C_OrderLine</code></a></td><td>C_OrderLine_ID ile eşleşir</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>C_UOM_ID ile eşleşir</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>M_AttributeSetInstance_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+<tr><td><code>M_Requisition_ID</code></td><td><a href="M_Requisition.html"><code>M_Requisition</code></a></td><td>M_Requisition_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PP_MRP.html"><code>PP_MRP</code></a>, <a href="M_DemandDetail.html"><code>M_DemandDetail</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/06-satinalma.md#m_requisitionline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_RequisitionLine.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

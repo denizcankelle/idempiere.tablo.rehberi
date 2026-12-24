@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PP_Product_Planning tablosu: Ürün planlama bilgileri | iDempiere</title>
+<meta name="description" content="iDempiere PP_Product_Planning tablosu: Ürün planlama bilgileri. 17 alanın Türkçe açıklaması ve tipi: PP_Product_Planning_ID, AD_Workflow_ID, DD_NetworkDistribution_ID, DeliveryTime_Promised, IsPhantom, M_Product_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Product_Planning.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Product_Planning.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PP_Product_Planning.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PP_Product_Planning", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Product_Planning.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m10">Üretim ve Planlama</a></nav>
+<h1><code>PP_Product_Planning</code> tablosu</h1>
+<p>Ürün planlama bilgileri. iDempiere veritabanında, Üretim ve Planlama modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PP_Product_Planning_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PP_Product_Planning_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Workflow_ID</code></td><td>İş akışı</td><td>numeric (10)</td></tr>
+<tr><td><code>DD_NetworkDistribution_ID</code></td><td>Dağıtım ağı</td><td>numeric (10)</td></tr>
+<tr><td><code>DeliveryTime_Promised</code></td><td>Söz verilen teslim süresi</td><td>numeric</td></tr>
+<tr><td><code>IsPhantom</code></td><td>Hayalet (ara) ürün mü?</td><td>char (1)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td>Depo</td><td>numeric (10)</td></tr>
+<tr><td><code>Order_Max</code></td><td>En çok sipariş miktarı</td><td>numeric</td></tr>
+<tr><td><code>Order_Min</code></td><td>En az sipariş miktarı</td><td>numeric</td></tr>
+<tr><td><code>Order_Pack</code></td><td>Sipariş paket miktarı</td><td>numeric</td></tr>
+<tr><td><code>PP_Product_BOM_ID</code></td><td>Ürün ağacı</td><td>numeric (10)</td></tr>
+<tr><td><code>Planner_ID</code></td><td>Planlayıcı</td><td>numeric (10)</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td>Kaynak</td><td>numeric (10)</td></tr>
+<tr><td><code>SafetyStock</code></td><td>Emniyet stoku</td><td>numeric</td></tr>
+<tr><td><code>TransfertTime</code></td><td>Transfer süresi</td><td>numeric</td></tr>
+<tr><td><code>WorkingTime</code></td><td>Çalışma süresi</td><td>numeric</td></tr>
+<tr><td><code>Yield</code></td><td>Verim yüzdesi</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_Workflow_ID</code></td><td><a href="AD_Workflow.html"><code>AD_Workflow</code></a></td><td>AD_Workflow_ID ile eşleşir</td></tr>
+<tr><td><code>DD_NetworkDistribution_ID</code></td><td><a href="DD_NetworkDistribution.html"><code>DD_NetworkDistribution</code></a></td><td>DD_NetworkDistribution_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td><a href="M_Warehouse.html"><code>M_Warehouse</code></a></td><td>M_Warehouse_ID ile eşleşir</td></tr>
+<tr><td><code>PP_Product_BOM_ID</code></td><td><a href="PP_Product_BOM.html"><code>PP_Product_BOM</code></a></td><td>PP_Product_BOM_ID ile eşleşir</td></tr>
+<tr><td><code>Planner_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td><a href="S_Resource.html"><code>S_Resource</code></a></td><td>S_Resource_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/11-uretim.md#pp_product_planning">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PP_Product_Planning.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_ShippingTransaction table: Shipper system transactions | iDempiere</title>
+<meta name="description" content="iDempiere table M_ShippingTransaction: Shipper system transactions. Descriptions and types of its 41 fields: M_ShippingTransaction_ID, AD_User_ID, Action, Bill_Location_ID, BoxCount, C_BP_ShippingAcct_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_ShippingTransaction.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_ShippingTransaction.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_ShippingTransaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_ShippingTransaction", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_ShippingTransaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m4">Orders and Shipping</a></nav>
+<h1><code>M_ShippingTransaction</code> table</h1>
+<p>Shipper system transactions. Part of the Orders and Shipping module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>M_ShippingTransaction_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>M_ShippingTransaction_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>User/Contact</td><td>numeric (10)</td></tr>
+<tr><td><code>Action</code></td><td>Action</td><td>varchar</td></tr>
+<tr><td><code>Bill_Location_ID</code></td><td>Invoice Location</td><td>numeric (10)</td></tr>
+<tr><td><code>BoxCount</code></td><td>Box Count</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BP_ShippingAcct_ID</code></td><td>Business Partner Shipping Account</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_Location_ID</code></td><td>Partner Location</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td>Invoice</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Order_ID</code></td><td>Order</td><td>numeric (10)</td></tr>
+<tr><td><code>C_UOM_Length_ID</code></td><td>UOM for Length</td><td>numeric (10)</td></tr>
+<tr><td><code>C_UOM_Weight_ID</code></td><td>UOM for Weight</td><td>numeric (10)</td></tr>
+<tr><td><code>DateReceived</code></td><td>Date Received</td><td>timestamp</td></tr>
+<tr><td><code>DeliveryConfirmation</code></td><td>Delivery Confirmation</td><td>char (1)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>FOB</code></td><td>Freight Terms</td><td>varchar</td></tr>
+<tr><td><code>FreightAmt</code></td><td>Freight Amount</td><td>numeric</td></tr>
+<tr><td><code>FreightCharges</code></td><td>Freight Charges</td><td>varchar</td></tr>
+<tr><td><code>Height</code></td><td>Height</td><td>numeric</td></tr>
+<tr><td><code>HomeDeliveryPremiumDate</code></td><td>Date</td><td>timestamp</td></tr>
+<tr><td><code>Insurance</code></td><td>Insurance</td><td>varchar</td></tr>
+<tr><td><code>Length</code></td><td>Length</td><td>numeric</td></tr>
+<tr><td><code>M_InOut_ID</code></td><td>Shipment/Receipt</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Package_ID</code></td><td>Package</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Shipper_ID</code></td><td>Shipper</td><td>numeric (10)</td></tr>
+<tr><td><code>M_ShippingProcessor_ID</code></td><td>Shipping Processor</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td>Warehouse</td><td>numeric (10)</td></tr>
+<tr><td><code>NotificationType</code></td><td>Notification Type</td><td>varchar</td></tr>
+<tr><td><code>POReference</code></td><td>Order Reference</td><td>varchar</td></tr>
+<tr><td><code>PaymentRule</code></td><td>Payment Rule (<code>B</code> cash, <code>D</code> direct debit, <code>K</code> credit card, <code>M</code> mixed POS payment, <code>P</code> on credit, <code>S</code> check, <code>T</code> direct deposit)</td><td>varchar</td></tr>
+<tr><td><code>Price</code></td><td>Price</td><td>numeric</td></tr>
+<tr><td><code>PriceActual</code></td><td>Unit Price</td><td>numeric</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td>Sales Representative</td><td>numeric (10)</td></tr>
+<tr><td><code>ShipDate</code></td><td>Ship Date</td><td>timestamp</td></tr>
+<tr><td><code>ShipperAccount</code></td><td>Shipper Account Number</td><td>varchar</td></tr>
+<tr><td><code>ShippingRespMessage</code></td><td>Response Message</td><td>varchar</td></tr>
+<tr><td><code>TrackingNo</code></td><td>Tracking No</td><td>varchar</td></tr>
+<tr><td><code>Weight</code></td><td>Weight</td><td>numeric</td></tr>
+<tr><td><code>Width</code></td><td>Width</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>matches AD_User_ID</td></tr>
+<tr><td><code>Bill_Location_ID</code></td><td><a href="C_BPartner_Location.html"><code>C_BPartner_Location</code></a></td><td>matches C_BPartner_Location_ID</td></tr>
+<tr><td><code>C_BP_ShippingAcct_ID</code></td><td><a href="C_BP_ShippingAcct.html"><code>C_BP_ShippingAcct</code></a></td><td>matches C_BP_ShippingAcct_ID</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>C_BPartner_Location_ID</code></td><td><a href="C_BPartner_Location.html"><code>C_BPartner_Location</code></a></td><td>matches C_BPartner_Location_ID</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td><a href="C_Invoice.html"><code>C_Invoice</code></a></td><td>matches C_Invoice_ID</td></tr>
+<tr><td><code>C_Order_ID</code></td><td><a href="C_Order.html"><code>C_Order</code></a></td><td>matches C_Order_ID</td></tr>
+<tr><td><code>C_UOM_Length_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>matches C_UOM_ID</td></tr>
+<tr><td><code>C_UOM_Weight_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>matches C_UOM_ID</td></tr>
+<tr><td><code>M_InOut_ID</code></td><td><a href="M_InOut.html"><code>M_InOut</code></a></td><td>matches M_InOut_ID</td></tr>
+<tr><td><code>M_Package_ID</code></td><td><a href="M_Package.html"><code>M_Package</code></a></td><td>matches M_Package_ID</td></tr>
+<tr><td><code>M_Shipper_ID</code></td><td><a href="M_Shipper.html"><code>M_Shipper</code></a></td><td>matches M_Shipper_ID</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td><a href="M_Warehouse.html"><code>M_Warehouse</code></a></td><td>matches M_Warehouse_ID</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>matches AD_User_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="M_ShippingTransactionLine.html"><code>M_ShippingTransactionLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/05-siparis.md#m_shippingtransaction">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/M_ShippingTransaction.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

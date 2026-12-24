@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_PaymentTerm tablosu: Ödeme koşulları | iDempiere</title>
+<meta name="description" content="iDempiere C_PaymentTerm tablosu: Ödeme koşulları. 20 alanın Türkçe açıklaması ve tipi: C_PaymentTerm_ID, AfterDelivery, Description, Discount, Discount2, DiscountDays.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_PaymentTerm.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_PaymentTerm.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_PaymentTerm.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_PaymentTerm", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_PaymentTerm.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m6">Fatura ve Vergi</a></nav>
+<h1><code>C_PaymentTerm</code> tablosu</h1>
+<p>Ödeme koşulları. iDempiere veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>C_PaymentTerm_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>C_PaymentTerm_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AfterDelivery</code></td><td>Teslimden sonra mı?</td><td>char (1)</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>Discount</code></td><td>İskonto yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>Discount2</code></td><td>İkinci iskonto yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>DiscountDays</code></td><td>İskonto günü</td><td>numeric (10)</td></tr>
+<tr><td><code>DiscountDays2</code></td><td>İkinci iskonto günü</td><td>numeric (10)</td></tr>
+<tr><td><code>DocumentNote</code></td><td>Belge notu</td><td>varchar</td></tr>
+<tr><td><code>FixMonthCutoff</code></td><td>Ay kesim günü</td><td>numeric (10)</td></tr>
+<tr><td><code>FixMonthDay</code></td><td>Ayın günü</td><td>numeric (10)</td></tr>
+<tr><td><code>FixMonthOffset</code></td><td>Ay farkı</td><td>numeric (10)</td></tr>
+<tr><td><code>GraceDays</code></td><td>Ek süre (gün)</td><td>numeric (10)</td></tr>
+<tr><td><code>IsDefault</code></td><td>Varsayılan mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsDueFixed</code></td><td>Sabit vade tarihi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsNextBusinessDay</code></td><td>Sonraki iş gününe kaysın mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsValid</code></td><td>Geçerli mi?</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>NetDays</code></td><td>Vade günü</td><td>numeric (10)</td></tr>
+<tr><td><code>PaymentTermUsage</code></td><td>Kullanım yeri (<code>B</code> ikisi, <code>P</code> alış, <code>S</code> satış)</td><td>varchar</td></tr>
+<tr><td><code>Value</code></td><td>Arama kodu</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="C_BPartner.html"><code>C_BPartner</code></a>, <a href="C_Order.html"><code>C_Order</code></a>, <a href="C_Invoice.html"><code>C_Invoice</code></a>, <a href="C_PaySchedule.html"><code>C_PaySchedule</code></a>, <a href="C_Withholding.html"><code>C_Withholding</code></a>, <a href="C_DunningLevel.html"><code>C_DunningLevel</code></a>, <a href="C_Project.html"><code>C_Project</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/07-fatura.md#c_paymentterm">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/C_PaymentTerm.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

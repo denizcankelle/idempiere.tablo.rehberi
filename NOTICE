@@ -1,0 +1,11 @@
+iDempiere Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma iDempiere'in resmî dokümanı değildir. iDempiere projesiyle bir bağlantısı
+yoktur ve proje tarafından onaylanmamıştır.
+
+Tablo adları, sütun adları, tipler, ekran etiketleri, kod değerleri ve ilişkiler aşağıdaki
+açık kaynaklı projenin tablo tanımlarından okundu. Açıklamalar ve sorgular bu rehber için
+yazıldı; kaynaktan kod veya açıklama metni alınmadı:
+
+- idempiere/idempiere, release-13 dalı (c4fceddbd214), GNU GPL v2

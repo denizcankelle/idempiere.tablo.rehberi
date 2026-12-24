@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_Role table: Roles | iDempiere</title>
+<meta name="description" content="iDempiere table AD_Role: Roles. Descriptions and types of its 18 fields: AD_Role_ID, AD_Tree_Menu_ID, AD_Tree_Org_ID, AmtApproval, C_Currency_ID, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Role.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Role.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Role.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_Role", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Role.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m16">System, Users and Access</a></nav>
+<h1><code>AD_Role</code> table</h1>
+<p>Roles. Part of the System, Users and Access module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>AD_Role_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AD_Role_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Tree_Menu_ID</code></td><td>Menu Tree</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Tree_Org_ID</code></td><td>Organization Tree</td><td>numeric (10)</td></tr>
+<tr><td><code>AmtApproval</code></td><td>Approval Amount</td><td>numeric</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>IsAccessAllOrgs</code></td><td>Access all Orgs</td><td>char (1)</td></tr>
+<tr><td><code>IsCanApproveOwnDoc</code></td><td>Approve own Documents</td><td>char (1)</td></tr>
+<tr><td><code>IsCanExport</code></td><td>Can Export</td><td>char (1)</td></tr>
+<tr><td><code>IsCanReport</code></td><td>Can Report</td><td>char (1)</td></tr>
+<tr><td><code>IsChangeLog</code></td><td>Maintain Change Log</td><td>char (1)</td></tr>
+<tr><td><code>IsClientAdministrator</code></td><td>Tenant Administrator</td><td>char (1)</td></tr>
+<tr><td><code>IsManual</code></td><td>Manual</td><td>char (1)</td></tr>
+<tr><td><code>IsShowAcct</code></td><td>Show Accounting</td><td>char (1)</td></tr>
+<tr><td><code>MaxQueryRecords</code></td><td>Max Query Records</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>Supervisor_ID</code></td><td>Supervisor</td><td>numeric (10)</td></tr>
+<tr><td><code>UserLevel</code></td><td>User Level</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Tree_Menu_ID</code></td><td><a href="AD_Tree.html"><code>AD_Tree</code></a></td><td>matches AD_Tree_ID</td></tr>
+<tr><td><code>AD_Tree_Org_ID</code></td><td><a href="AD_Tree.html"><code>AD_Tree</code></a></td><td>matches AD_Tree_ID</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+<tr><td><code>Supervisor_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>matches AD_User_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="R_Request.html"><code>R_Request</code></a>, <a href="R_RequestAction.html"><code>R_RequestAction</code></a>, <a href="PA_Goal.html"><code>PA_Goal</code></a>, <a href="AD_User_Roles.html"><code>AD_User_Roles</code></a>, <a href="AD_UserQuery.html"><code>AD_UserQuery</code></a>, <a href="AD_Role_Included.html"><code>AD_Role_Included</code></a>, <a href="AD_Role_OrgAccess.html"><code>AD_Role_OrgAccess</code></a>, <a href="AD_Window_Access.html"><code>AD_Window_Access</code></a>, <a href="AD_Process_Access.html"><code>AD_Process_Access</code></a>, <a href="AD_Form_Access.html"><code>AD_Form_Access</code></a>, <a href="AD_Workflow_Access.html"><code>AD_Workflow_Access</code></a>, <a href="AD_Table_Access.html"><code>AD_Table_Access</code></a>, <a href="AD_Record_Access.html"><code>AD_Record_Access</code></a>, <a href="AD_Document_Action_Access.html"><code>AD_Document_Action_Access</code></a>, <a href="AD_Session.html"><code>AD_Session</code></a>, <a href="AD_BroadcastMessage.html"><code>AD_BroadcastMessage</code></a>, <a href="AD_RecentItem.html"><code>AD_RecentItem</code></a>, <a href="AD_AlertRecipient.html"><code>AD_AlertRecipient</code></a>, <a href="AD_WF_Responsible.html"><code>AD_WF_Responsible</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/17-sistem.md#ad_role">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AD_Role.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

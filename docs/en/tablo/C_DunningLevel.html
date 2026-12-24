@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_DunningLevel table: Dunning levels | iDempiere</title>
+<meta name="description" content="iDempiere table C_DunningLevel: Dunning levels. Descriptions and types of its 16 fields: C_DunningLevel_ID, C_Dunning_ID, C_PaymentTerm_ID, ChargeFee, ChargeInterest, DaysAfterDue.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_DunningLevel.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_DunningLevel.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_DunningLevel.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_DunningLevel", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_DunningLevel.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m6">Invoices and Taxes</a></nav>
+<h1><code>C_DunningLevel</code> table</h1>
+<p>Dunning levels. Part of the Invoices and Taxes module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>C_DunningLevel_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_DunningLevel_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Dunning_ID</code></td><td>Dunning</td><td>numeric (10)</td></tr>
+<tr><td><code>C_PaymentTerm_ID</code></td><td>Payment Term</td><td>numeric (10)</td></tr>
+<tr><td><code>ChargeFee</code></td><td>Charge fee</td><td>char (1)</td></tr>
+<tr><td><code>ChargeInterest</code></td><td>Charge Interest</td><td>char (1)</td></tr>
+<tr><td><code>DaysAfterDue</code></td><td>Days after due date</td><td>numeric</td></tr>
+<tr><td><code>DaysBetweenDunning</code></td><td>Days between dunning</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>InterestPercent</code></td><td>Interest in percent</td><td>numeric</td></tr>
+<tr><td><code>InvoiceCollectionType</code></td><td>Collection Status (<code>C</code> collection agency, <code>D</code> dunning, <code>L</code> legal procedure, <code>U</code> uncollectable)</td><td>varchar</td></tr>
+<tr><td><code>IsSetCreditStop</code></td><td>Credit Stop</td><td>char (1)</td></tr>
+<tr><td><code>IsShowAllDue</code></td><td>Show All Due</td><td>char (1)</td></tr>
+<tr><td><code>IsShowNotDue</code></td><td>Show Not Due</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>Note</code></td><td>Note</td><td>varchar</td></tr>
+<tr><td><code>PrintName</code></td><td>Print Text</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_Dunning_ID</code></td><td><a href="C_Dunning.html"><code>C_Dunning</code></a></td><td>matches C_Dunning_ID</td></tr>
+<tr><td><code>C_PaymentTerm_ID</code></td><td><a href="C_PaymentTerm.html"><code>C_PaymentTerm</code></a></td><td>matches C_PaymentTerm_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="C_Invoice.html"><code>C_Invoice</code></a>, <a href="C_DunningRun.html"><code>C_DunningRun</code></a>, <a href="C_DunningRunEntry.html"><code>C_DunningRunEntry</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/07-fatura.md#c_dunninglevel">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/C_DunningLevel.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

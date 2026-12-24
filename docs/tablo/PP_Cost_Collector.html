@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PP_Cost_Collector tablosu: Üretim malzeme ve süre kayıtları | iDempiere</title>
+<meta name="description" content="iDempiere PP_Cost_Collector tablosu: Üretim malzeme ve süre kayıtları. 37 alanın Türkçe açıklaması ve tipi: PP_Cost_Collector_ID, AD_OrgTrx_ID, AD_User_ID, C_Activity_ID, C_Campaign_ID, C_DocTypeTarget_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Cost_Collector.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Cost_Collector.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PP_Cost_Collector.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PP_Cost_Collector", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Cost_Collector.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m10">Üretim ve Planlama</a></nav>
+<h1><code>PP_Cost_Collector</code> tablosu</h1>
+<p>Üretim malzeme ve süre kayıtları. iDempiere veritabanında, Üretim ve Planlama modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PP_Cost_Collector_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PP_Cost_Collector_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_OrgTrx_ID</code></td><td>İşlemi yapan organizasyon</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>Kullanıcı veya ilgili kişi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td>Faaliyet (masraf) merkezi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td>Kampanya</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocTypeTarget_ID</code></td><td>Hedef belge tipi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Belge tipi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Project_ID</code></td><td>Proje</td><td>numeric (10)</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td>Ölçü birimi</td><td>numeric (10)</td></tr>
+<tr><td><code>CostCollectorType</code></td><td>Üretim maliyet kaydı türü (<code>100</code> üretimden giriş, <code>110</code> malzeme çıkışı, <code>120</code> kullanım farkı, <code>130</code> yöntem farkı, <code>140</code> oran farkı, <code>150</code> karışım farkı, <code>160</code> operasyon kaydı)</td><td>varchar</td></tr>
+<tr><td><code>DateAcct</code></td><td>Muhasebe tarihi</td><td>timestamp</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Yapılacak belge işlemi (<code>AP</code> onayla, <code>CL</code> kapat, <code>CO</code> tamamla, <code>IN</code> geçersiz kıl, <code>PO</code> muhasebeleştir, <code>PR</code> hazırla, <code>RA</code> yeni tarihle ters çevir, <code>RC</code> aynı tarihle ters çevir, <code>RE</code> yeniden aç, <code>RJ</code> reddet, <code>VO</code> iptal et, <code>WC</code> tamamlanmayı bekle, <code>XL</code> kilidi aç)</td><td>varchar</td></tr>
+<tr><td><code>DocStatus</code></td><td>Belge durumu (<code>??</code> bilinmiyor, <code>AP</code> onaylandı, <code>CL</code> kapandı, <code>CO</code> tamamlandı, <code>DR</code> taslak, <code>IN</code> geçersiz, <code>IP</code> işlemde, <code>NA</code> onaylanmadı, <code>RE</code> ters çevrildi, <code>VO</code> iptal edildi, <code>WC</code> onay bekliyor, <code>WP</code> ödeme bekliyor)</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>DurationReal</code></td><td>Gerçekleşen süre</td><td>numeric</td></tr>
+<tr><td><code>IsSubcontracting</code></td><td>Fason mu?</td><td>char (1)</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Lot, seri ve özellik kaydı</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Locator_ID</code></td><td>Depo gözü</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td>Depo</td><td>numeric (10)</td></tr>
+<tr><td><code>MovementDate</code></td><td>Hareket tarihi</td><td>timestamp</td></tr>
+<tr><td><code>MovementQty</code></td><td>Hareket miktarı</td><td>numeric</td></tr>
+<tr><td><code>PP_Order_BOMLine_ID</code></td><td>Üretim emri malzeme satırı</td><td>numeric (10)</td></tr>
+<tr><td><code>PP_Order_ID</code></td><td>Üretim emri</td><td>numeric (10)</td></tr>
+<tr><td><code>PP_Order_Node_ID</code></td><td>Üretim emri operasyonu</td><td>numeric (10)</td></tr>
+<tr><td><code>PP_Order_Workflow_ID</code></td><td>Üretim emri rotası</td><td>numeric (10)</td></tr>
+<tr><td><code>Posted</code></td><td>Muhasebeleşti mi?</td><td>char (1)</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>ProcessedOn</code></td><td>İşlenme zamanı</td><td>numeric</td></tr>
+<tr><td><code>QtyReject</code></td><td>Reddedilen miktar</td><td>numeric</td></tr>
+<tr><td><code>Reversal_ID</code></td><td>Ters kaydın numarası</td><td>numeric (10)</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td>Kaynak</td><td>numeric (10)</td></tr>
+<tr><td><code>ScrappedQty</code></td><td>Hurda miktarı</td><td>numeric</td></tr>
+<tr><td><code>SetupTimeReal</code></td><td>Gerçekleşen hazırlık süresi</td><td>numeric</td></tr>
+<tr><td><code>User1_ID</code></td><td>Kullanıcı hesap boyutu 1</td><td>numeric (10)</td></tr>
+<tr><td><code>User2_ID</code></td><td>Kullanıcı hesap boyutu 2</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td><a href="C_Activity.html"><code>C_Activity</code></a></td><td>C_Activity_ID ile eşleşir</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td><a href="C_Campaign.html"><code>C_Campaign</code></a></td><td>C_Campaign_ID ile eşleşir</td></tr>
+<tr><td><code>C_DocTypeTarget_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>C_DocType_ID ile eşleşir</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>C_DocType_ID ile eşleşir</td></tr>
+<tr><td><code>C_Project_ID</code></td><td><a href="C_Project.html"><code>C_Project</code></a></td><td>C_Project_ID ile eşleşir</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>C_UOM_ID ile eşleşir</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>M_AttributeSetInstance_ID ile eşleşir</td></tr>
+<tr><td><code>M_Locator_ID</code></td><td><a href="M_Locator.html"><code>M_Locator</code></a></td><td>M_Locator_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td><a href="M_Warehouse.html"><code>M_Warehouse</code></a></td><td>M_Warehouse_ID ile eşleşir</td></tr>
+<tr><td><code>PP_Order_BOMLine_ID</code></td><td><a href="PP_Order_BOMLine.html"><code>PP_Order_BOMLine</code></a></td><td>PP_Order_BOMLine_ID ile eşleşir</td></tr>
+<tr><td><code>PP_Order_ID</code></td><td><a href="PP_Order.html"><code>PP_Order</code></a></td><td>PP_Order_ID ile eşleşir</td></tr>
+<tr><td><code>PP_Order_Node_ID</code></td><td><a href="PP_Order_Node.html"><code>PP_Order_Node</code></a></td><td>PP_Order_Node_ID ile eşleşir</td></tr>
+<tr><td><code>PP_Order_Workflow_ID</code></td><td><a href="PP_Order_Workflow.html"><code>PP_Order_Workflow</code></a></td><td>PP_Order_Workflow_ID ile eşleşir</td></tr>
+<tr><td><code>S_Resource_ID</code></td><td><a href="S_Resource.html"><code>S_Resource</code></a></td><td>S_Resource_ID ile eşleşir</td></tr>
+<tr><td><code>User1_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>User2_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="M_Transaction.html"><code>M_Transaction</code></a>, <a href="C_OrderLine.html"><code>C_OrderLine</code></a>, <a href="M_CostDetail.html"><code>M_CostDetail</code></a>, <a href="PP_Cost_CollectorMA.html"><code>PP_Cost_CollectorMA</code></a>, <a href="HR_Movement.html"><code>HR_Movement</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/11-uretim.md#pp_cost_collector">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PP_Cost_Collector.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

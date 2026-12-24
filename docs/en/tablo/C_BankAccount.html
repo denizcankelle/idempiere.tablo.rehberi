@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_BankAccount table: Bank and cash accounts | iDempiere</title>
+<meta name="description" content="iDempiere table C_BankAccount: Bank and cash accounts. Descriptions and types of its 13 fields: C_BankAccount_ID, AccountNo, BBAN, BankAccountType, C_Bank_ID, C_Currency_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BankAccount.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BankAccount.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BankAccount.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_BankAccount", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BankAccount.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m7">Payments, Bank and Cash</a></nav>
+<h1><code>C_BankAccount</code> table</h1>
+<p>Bank and cash accounts. Part of the Payments, Bank and Cash module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>C_BankAccount_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_BankAccount_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AccountNo</code></td><td>Account No</td><td>varchar</td></tr>
+<tr><td><code>BBAN</code></td><td>BBAN</td><td>varchar</td></tr>
+<tr><td><code>BankAccountType</code></td><td>Bank Account Type (<code>B</code> cash, <code>C</code> checking, <code>D</code> card, <code>S</code> savings)</td><td>varchar</td></tr>
+<tr><td><code>C_Bank_ID</code></td><td>Bank</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td>Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>CreditLimit</code></td><td>Credit Limit</td><td>numeric</td></tr>
+<tr><td><code>CurrentBalance</code></td><td>Current balance</td><td>numeric</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>varchar</td></tr>
+<tr><td><code>IsDefault</code></td><td>Default</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>Value</code></td><td>Search Key</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_Bank_ID</code></td><td><a href="C_Bank.html"><code>C_Bank</code></a></td><td>matches C_Bank_ID</td></tr>
+<tr><td><code>C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="C_Payment.html"><code>C_Payment</code></a>, <a href="C_PaymentTransaction.html"><code>C_PaymentTransaction</code></a>, <a href="C_PaymentProcessor.html"><code>C_PaymentProcessor</code></a>, <a href="C_PaySelection.html"><code>C_PaySelection</code></a>, <a href="C_DepositBatch.html"><code>C_DepositBatch</code></a>, <a href="C_BankAccountDoc.html"><code>C_BankAccountDoc</code></a>, <a href="C_BankAccount_Acct.html"><code>C_BankAccount_Acct</code></a>, <a href="C_BankAccount_Processor.html"><code>C_BankAccount_Processor</code></a>, <a href="C_BankStatement.html"><code>C_BankStatement</code></a>, <a href="C_BankTransfer.html"><code>C_BankTransfer</code></a>, <a href="C_CashLine.html"><code>C_CashLine</code></a>, <a href="C_POS.html"><code>C_POS</code></a>, <a href="C_ElementValue.html"><code>C_ElementValue</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/08-odeme.md#c_bankaccount">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/C_BankAccount.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

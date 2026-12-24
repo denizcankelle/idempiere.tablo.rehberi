@@ -1,0 +1,14 @@
+{
+  "tur": "sap",
+  "program": "iDempiere",
+  "ad": "iDempiere Tablo Rehberi",
+  "ad_en": "iDempiere Table Guide",
+  "site": "https://denizcankelle.github.io/idempiere.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/idempiere.tablo.rehberi",
+  "renk": [
+    "#8a2b4e",
+    "#ef9ab8"
+  ],
+  "uyari": "iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.",
+  "uyari_en": "Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation."
+}

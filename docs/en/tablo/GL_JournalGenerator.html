@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_JournalGenerator table: GL journal generators | iDempiere</title>
+<meta name="description" content="iDempiere table GL_JournalGenerator: GL journal generators. Descriptions and types of its 8 fields: GL_JournalGenerator_ID, C_AcctSchema_ID, C_DocType_ID, Description, GL_Category_ID, Help.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/GL_JournalGenerator.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/GL_JournalGenerator.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/GL_JournalGenerator.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_JournalGenerator", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/GL_JournalGenerator.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m8">Accounting</a></nav>
+<h1><code>GL_JournalGenerator</code> table</h1>
+<p>GL journal generators. Part of the Accounting module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>GL_JournalGenerator_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>GL_JournalGenerator_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_AcctSchema_ID</code></td><td>Accounting Schema</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Document Type</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>GL_Category_ID</code></td><td>GL Category</td><td>numeric (10)</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting Type (<code>A</code> actual, <code>B</code> budget, <code>E</code> commitment, <code>R</code> reservation, <code>S</code> statistical)</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_AcctSchema_ID</code></td><td><a href="C_AcctSchema.html"><code>C_AcctSchema</code></a></td><td>matches C_AcctSchema_ID</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>matches C_DocType_ID</td></tr>
+<tr><td><code>GL_Category_ID</code></td><td><a href="GL_Category.html"><code>GL_Category</code></a></td><td>matches GL_Category_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="GL_JournalGeneratorLine.html"><code>GL_JournalGeneratorLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/09-muhasebe.md#gl_journalgenerator">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GL_JournalGenerator.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

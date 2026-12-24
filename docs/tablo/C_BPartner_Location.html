@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_BPartner_Location tablosu: Cari adresleri | iDempiere</title>
+<meta name="description" content="iDempiere C_BPartner_Location tablosu: Cari adresleri. 13 alanın Türkçe açıklaması ve tipi: C_BPartner_Location_ID, C_BPartner_ID, C_Location_ID, C_SalesRegion_ID, Fax, ISDN.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BPartner_Location.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BPartner_Location.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BPartner_Location.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_BPartner_Location", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BPartner_Location.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari ve Adres</a></nav>
+<h1><code>C_BPartner_Location</code> tablosu</h1>
+<p>Cari adresleri. iDempiere veritabanında, Cari ve Adres modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>C_BPartner_Location_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_Location_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Location_ID</code></td><td>Adres</td><td>numeric (10)</td></tr>
+<tr><td><code>C_SalesRegion_ID</code></td><td>Satış bölgesi</td><td>numeric (10)</td></tr>
+<tr><td><code>Fax</code></td><td>Faks</td><td>varchar</td></tr>
+<tr><td><code>ISDN</code></td><td>ISDN numarası</td><td>varchar</td></tr>
+<tr><td><code>IsBillTo</code></td><td>Fatura adresi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsPayFrom</code></td><td>Ödeme adresi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsRemitTo</code></td><td>Havale adresi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsShipTo</code></td><td>Sevk adresi mi?</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>Phone</code></td><td>Telefon</td><td>varchar</td></tr>
+<tr><td><code>Phone2</code></td><td>İkinci telefon</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_Location_ID</code></td><td><a href="C_Location.html"><code>C_Location</code></a></td><td>C_Location_ID ile eşleşir</td></tr>
+<tr><td><code>C_SalesRegion_ID</code></td><td><a href="C_SalesRegion.html"><code>C_SalesRegion</code></a></td><td>C_SalesRegion_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="C_BP_Relation.html"><code>C_BP_Relation</code></a>, <a href="C_BP_ShippingAcct.html"><code>C_BP_ShippingAcct</code></a>, <a href="M_Movement.html"><code>M_Movement</code></a>, <a href="DD_Order.html"><code>DD_Order</code></a>, <a href="M_DistributionListLine.html"><code>M_DistributionListLine</code></a>, <a href="M_DistributionRun.html"><code>M_DistributionRun</code></a>, <a href="C_Order.html"><code>C_Order</code></a>, <a href="C_OrderLine.html"><code>C_OrderLine</code></a>, <a href="M_InOut.html"><code>M_InOut</code></a>, <a href="M_Package.html"><code>M_Package</code></a>, <a href="M_ShippingTransaction.html"><code>M_ShippingTransaction</code></a>, <a href="C_RfQ.html"><code>C_RfQ</code></a>, <a href="C_RfQResponse.html"><code>C_RfQResponse</code></a>, <a href="C_RfQ_TopicSubscriber.html"><code>C_RfQ_TopicSubscriber</code></a>, <a href="C_Invoice.html"><code>C_Invoice</code></a>, <a href="C_InvoiceBatchLine.html"><code>C_InvoiceBatchLine</code></a>, <a href="C_DunningRunEntry.html"><code>C_DunningRunEntry</code></a>, <a href="A_Asset.html"><code>A_Asset</code></a>, <a href="A_Asset_Change.html"><code>A_Asset_Change</code></a>, <a href="C_Project.html"><code>C_Project</code></a>, <a href="AD_User.html"><code>AD_User</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/01-cari.md#c_bpartner_location">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/C_BPartner_Location.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

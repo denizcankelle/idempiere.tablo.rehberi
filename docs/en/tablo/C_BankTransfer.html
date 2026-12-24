@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_BankTransfer table: Transfers between bank accounts | iDempiere</title>
+<meta name="description" content="iDempiere table C_BankTransfer: Transfers between bank accounts. Descriptions and types of its 21 fields: C_BankTransfer_ID, C_ConversionType_ID, DateAcct, Description, DocAction, DocStatus.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BankTransfer.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_BankTransfer.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BankTransfer.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_BankTransfer", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_BankTransfer.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m7">Payments, Bank and Cash</a></nav>
+<h1><code>C_BankTransfer</code> table</h1>
+<p>Transfers between bank accounts. Part of the Payments, Bank and Cash module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>C_BankTransfer_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_BankTransfer_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_ConversionType_ID</code></td><td>Currency Type</td><td>numeric (10)</td></tr>
+<tr><td><code>DateAcct</code></td><td>Account Date</td><td>timestamp</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Document Action (<code>AP</code> approve, <code>CL</code> close, <code>CO</code> complete, <code>IN</code> invalidate, <code>PO</code> post, <code>PR</code> prepare, <code>RA</code> reverse - accrual, <code>RC</code> reverse - correct, <code>RE</code> re-activate, <code>RJ</code> reject, <code>VO</code> void, <code>WC</code> wait complete, <code>XL</code> unlock)</td><td>varchar</td></tr>
+<tr><td><code>DocStatus</code></td><td>Document Status (<code>??</code> unknown, <code>AP</code> approved, <code>CL</code> closed, <code>CO</code> completed, <code>DR</code> drafted, <code>IN</code> invalid, <code>IP</code> in progress, <code>NA</code> not approved, <code>RE</code> reversed, <code>VO</code> voided, <code>WC</code> waiting confirmation, <code>WP</code> waiting payment)</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Document No</td><td>varchar</td></tr>
+<tr><td><code>From_AD_Org_ID</code></td><td>From Organization</td><td>numeric (10)</td></tr>
+<tr><td><code>From_Amt</code></td><td>From Amount</td><td>numeric</td></tr>
+<tr><td><code>From_C_BPartner_ID</code></td><td>From Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>From_C_BankAccount_ID</code></td><td>From Bank Account</td><td>numeric (10)</td></tr>
+<tr><td><code>From_C_Currency_ID</code></td><td>From Bank Currency</td><td>numeric (10)</td></tr>
+<tr><td><code>IsOverrideCurrencyRate</code></td><td>Override Currency Conversion Rate</td><td>char (1)</td></tr>
+<tr><td><code>PayDate</code></td><td>Payment date</td><td>timestamp</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+<tr><td><code>Rate</code></td><td>Ratio</td><td>numeric</td></tr>
+<tr><td><code>To_AD_Org_ID</code></td><td>To Organization</td><td>numeric (10)</td></tr>
+<tr><td><code>To_Amt</code></td><td>To Amount</td><td>numeric</td></tr>
+<tr><td><code>To_C_BPartner_ID</code></td><td>To Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>To_C_BankAccount_ID</code></td><td>To Bank Account</td><td>numeric (10)</td></tr>
+<tr><td><code>To_C_Currency_ID</code></td><td>To Bank Currency</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_ConversionType_ID</code></td><td><a href="C_ConversionType.html"><code>C_ConversionType</code></a></td><td>matches C_ConversionType_ID</td></tr>
+<tr><td><code>From_C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>From_C_BankAccount_ID</code></td><td><a href="C_BankAccount.html"><code>C_BankAccount</code></a></td><td>matches C_BankAccount_ID</td></tr>
+<tr><td><code>From_C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+<tr><td><code>To_C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>To_C_BankAccount_ID</code></td><td><a href="C_BankAccount.html"><code>C_BankAccount</code></a></td><td>matches C_BankAccount_ID</td></tr>
+<tr><td><code>To_C_Currency_ID</code></td><td><a href="C_Currency.html"><code>C_Currency</code></a></td><td>matches C_Currency_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="C_Payment.html"><code>C_Payment</code></a>, <a href="C_AllocationLine.html"><code>C_AllocationLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/08-odeme.md#c_banktransfer">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/C_BankTransfer.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

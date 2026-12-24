@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PP_Order_BOM table: Bill of materials of a manufacturing order | iDempiere</title>
+<meta name="description" content="iDempiere table PP_Order_BOM: Bill of materials of a manufacturing order. Descriptions and types of its 17 fields: PP_Order_BOM_ID, BOMType, BOMUse, C_UOM_ID, CopyFrom, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PP_Order_BOM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/PP_Order_BOM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PP_Order_BOM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PP_Order_BOM", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/PP_Order_BOM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m10">Manufacturing and Planning</a></nav>
+<h1><code>PP_Order_BOM</code> table</h1>
+<p>Bill of materials of a manufacturing order. Part of the Manufacturing and Planning module in the iDempiere database.</p>
+<p>Primary key: <code>PP_Order_BOM_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PP_Order_BOM_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>BOMType</code></td><td>BOM Type (<code>A</code> current active, <code>C</code> product configure, <code>F</code> future, <code>K</code> Make-To-Kit, <code>M</code> maintenance, <code>O</code> Make-To-Order, <code>P</code> previous, <code>R</code> repair, <code>S</code> previous, spare)</td><td>varchar</td></tr>
+<tr><td><code>BOMUse</code></td><td>BOM Use (<code>A</code> master, <code>E</code> engineering, <code>M</code> manufacturing, <code>P</code> planning, <code>Q</code> quality)</td><td>varchar</td></tr>
+<tr><td><code>C_UOM_ID</code></td><td>UOM</td><td>numeric (10)</td></tr>
+<tr><td><code>CopyFrom</code></td><td>Copy From</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Document No</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Attribute Set Instance</td><td>numeric (10)</td></tr>
+<tr><td><code>M_ChangeNotice_ID</code></td><td>Change Notice</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PP_Order_ID</code></td><td>Manufacturing Order</td><td>numeric (10)</td></tr>
+<tr><td><code>Revision</code></td><td>Revision</td><td>varchar</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>timestamp</td></tr>
+<tr><td><code>Value</code></td><td>Search Key</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_UOM_ID</code></td><td><a href="C_UOM.html"><code>C_UOM</code></a></td><td>matches C_UOM_ID</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>matches M_AttributeSetInstance_ID</td></tr>
+<tr><td><code>M_ChangeNotice_ID</code></td><td><a href="M_ChangeNotice.html"><code>M_ChangeNotice</code></a></td><td>matches M_ChangeNotice_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+<tr><td><code>PP_Order_ID</code></td><td><a href="PP_Order.html"><code>PP_Order</code></a></td><td>matches PP_Order_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PP_Order_BOMLine.html"><code>PP_Order_BOMLine</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/11-uretim.md#pp_order_bom">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PP_Order_BOM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

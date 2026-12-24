@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C_TaxDefinition table: Tax determination rules | iDempiere</title>
+<meta name="description" content="iDempiere table C_TaxDefinition: Tax determination rules. Descriptions and types of its 19 fields: C_TaxDefinition_ID, AD_OrgType_ID, C_BP_Group_ID, C_BPartner_ID, C_TaxBase_ID, C_TaxCategory_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_TaxDefinition.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/C_TaxDefinition.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_TaxDefinition.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "C_TaxDefinition", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/C_TaxDefinition.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m6">Invoices and Taxes</a></nav>
+<h1><code>C_TaxDefinition</code> table</h1>
+<p>Tax determination rules. Part of the Invoices and Taxes module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>C_TaxDefinition_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>C_TaxDefinition_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_OrgType_ID</code></td><td>Organization Type</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BP_Group_ID</code></td><td>Business Partner Group</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Business Partner</td><td>numeric (10)</td></tr>
+<tr><td><code>C_TaxBase_ID</code></td><td>Tax Base</td><td>numeric (10)</td></tr>
+<tr><td><code>C_TaxCategory_ID</code></td><td>Tax Category</td><td>numeric (10)</td></tr>
+<tr><td><code>C_TaxGroup_ID</code></td><td>Tax Group</td><td>numeric (10)</td></tr>
+<tr><td><code>C_TaxType_ID</code></td><td>Tax Type</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Tax_ID</code></td><td>Tax</td><td>numeric (10)</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsInvoiced</code></td><td>Invoiced</td><td>char (1)</td></tr>
+<tr><td><code>M_Product_Category_ID</code></td><td>Product Category</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>SeqNo</code></td><td>Sequence</td><td>numeric (10)</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>timestamp</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>timestamp</td></tr>
+<tr><td><code>Value</code></td><td>Search Key</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_OrgType_ID</code></td><td><a href="AD_OrgType.html"><code>AD_OrgType</code></a></td><td>matches AD_OrgType_ID</td></tr>
+<tr><td><code>C_BP_Group_ID</code></td><td><a href="C_BP_Group.html"><code>C_BP_Group</code></a></td><td>matches C_BP_Group_ID</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>matches C_BPartner_ID</td></tr>
+<tr><td><code>C_TaxBase_ID</code></td><td><a href="C_TaxBase.html"><code>C_TaxBase</code></a></td><td>matches C_TaxBase_ID</td></tr>
+<tr><td><code>C_TaxCategory_ID</code></td><td><a href="C_TaxCategory.html"><code>C_TaxCategory</code></a></td><td>matches C_TaxCategory_ID</td></tr>
+<tr><td><code>C_TaxGroup_ID</code></td><td><a href="C_TaxGroup.html"><code>C_TaxGroup</code></a></td><td>matches C_TaxGroup_ID</td></tr>
+<tr><td><code>C_TaxType_ID</code></td><td><a href="C_TaxType.html"><code>C_TaxType</code></a></td><td>matches C_TaxType_ID</td></tr>
+<tr><td><code>C_Tax_ID</code></td><td><a href="C_Tax.html"><code>C_Tax</code></a></td><td>matches C_Tax_ID</td></tr>
+<tr><td><code>M_Product_Category_ID</code></td><td><a href="M_Product_Category.html"><code>M_Product_Category</code></a></td><td>matches M_Product_Category_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/07-fatura.md#c_taxdefinition">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/C_TaxDefinition.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

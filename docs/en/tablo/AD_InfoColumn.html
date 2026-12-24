@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_InfoColumn table: Columns of an info window | iDempiere</title>
+<meta name="description" content="iDempiere table AD_InfoColumn: Columns of an info window. Descriptions and types of its 23 fields: AD_InfoColumn_ID, AD_Element_ID, AD_InfoWindow_ID, AD_Reference_ID, AD_Reference_Value_ID, AD_Val_Rule_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_InfoColumn.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_InfoColumn.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_InfoColumn.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_InfoColumn", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_InfoColumn.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m17">Application Dictionary and Workflow</a></nav>
+<h1><code>AD_InfoColumn</code> table</h1>
+<p>Columns of an info window. Part of the Application Dictionary and Workflow module in the iDempiere database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>AD_InfoColumn_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AD_InfoColumn_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Element_ID</code></td><td>System Element</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_InfoWindow_ID</code></td><td>Info Window</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_ID</code></td><td>Reference</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td>Reference Key</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td>Dynamic Validation</td><td>numeric (10)</td></tr>
+<tr><td><code>ColumnName</code></td><td>DB Column Name</td><td>varchar</td></tr>
+<tr><td><code>DefaultValue</code></td><td>Default Logic</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>DisplayLogic</code></td><td>Display Logic</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Entity Type</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Comment/Help</td><td>varchar</td></tr>
+<tr><td><code>IsCentrallyMaintained</code></td><td>Centrally maintained</td><td>char (1)</td></tr>
+<tr><td><code>IsDisplayed</code></td><td>Displayed</td><td>char (1)</td></tr>
+<tr><td><code>IsIdentifier</code></td><td>Identifier</td><td>char (1)</td></tr>
+<tr><td><code>IsKey</code></td><td>Key column</td><td>char (1)</td></tr>
+<tr><td><code>IsMandatory</code></td><td>Mandatory</td><td>char (1)</td></tr>
+<tr><td><code>IsRange</code></td><td>Range</td><td>char (1)</td></tr>
+<tr><td><code>IsReadOnly</code></td><td>Read Only</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>Placeholder</code></td><td>Placeholder</td><td>varchar</td></tr>
+<tr><td><code>SelectClause</code></td><td>Sql SELECT</td><td>varchar</td></tr>
+<tr><td><code>SeqNo</code></td><td>Sequence</td><td>numeric (10)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AD_Element_ID</code></td><td><a href="AD_Element.html"><code>AD_Element</code></a></td><td>matches AD_Element_ID</td></tr>
+<tr><td><code>AD_InfoWindow_ID</code></td><td><a href="AD_InfoWindow.html"><code>AD_InfoWindow</code></a></td><td>matches AD_InfoWindow_ID</td></tr>
+<tr><td><code>AD_Reference_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>matches AD_Reference_ID</td></tr>
+<tr><td><code>AD_Reference_Value_ID</code></td><td><a href="AD_Reference.html"><code>AD_Reference</code></a></td><td>matches AD_Reference_ID</td></tr>
+<tr><td><code>AD_Val_Rule_ID</code></td><td><a href="AD_Val_Rule.html"><code>AD_Val_Rule</code></a></td><td>matches AD_Val_Rule_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/18-sozluk.md#ad_infocolumn">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AD_InfoColumn.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

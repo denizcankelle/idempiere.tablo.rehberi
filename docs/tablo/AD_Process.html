@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD_Process tablosu: İşlemler ve raporlar | iDempiere</title>
+<meta name="description" content="iDempiere AD_Process tablosu: İşlemler ve raporlar. 17 alanın Türkçe açıklaması ve tipi: AD_Process_ID, AD_CtxHelp_ID, AD_Form_ID, AD_PrintFormat_ID, AD_ReportView_ID, AD_Workflow_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Process.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Process.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/AD_Process.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AD_Process", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/AD_Process.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m17">Uygulama Sözlüğü ve İş Akışı</a></nav>
+<h1><code>AD_Process</code> tablosu</h1>
+<p>İşlemler ve raporlar. iDempiere veritabanında, Uygulama Sözlüğü ve İş Akışı modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>AD_Process_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AD_Process_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_CtxHelp_ID</code></td><td>Yardım konusu</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Form_ID</code></td><td>Özel form</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_PrintFormat_ID</code></td><td>Baskı biçimi</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_ReportView_ID</code></td><td>Rapor görünümü</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Workflow_ID</code></td><td>İş akışı</td><td>numeric (10)</td></tr>
+<tr><td><code>AccessLevel</code></td><td>Veri erişim düzeyi (<code>1</code> organizasyon, <code>2</code> yalnızca şirket, <code>3</code> şirket ve organizasyon, <code>4</code> yalnızca sistem, <code>6</code> sistem ve şirket, <code>7</code> hepsi)</td><td>varchar</td></tr>
+<tr><td><code>Classname</code></td><td>Java sınıfı</td><td>varchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>EntityType</code></td><td>Kaydın sahibi olan modül</td><td>varchar</td></tr>
+<tr><td><code>FileNamePattern</code></td><td>Dosya adı kalıbı</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Yardım metni</td><td>varchar</td></tr>
+<tr><td><code>IsBetaFunctionality</code></td><td>Deneme aşamasında mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsReport</code></td><td>Rapor mu?</td><td>char (1)</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>varchar</td></tr>
+<tr><td><code>ProcedureName</code></td><td>Veritabanı yordamı</td><td>varchar</td></tr>
+<tr><td><code>Value</code></td><td>Arama kodu</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_Form_ID</code></td><td><a href="AD_Form.html"><code>AD_Form</code></a></td><td>AD_Form_ID ile eşleşir</td></tr>
+<tr><td><code>AD_PrintFormat_ID</code></td><td><a href="AD_PrintFormat.html"><code>AD_PrintFormat</code></a></td><td>AD_PrintFormat_ID ile eşleşir</td></tr>
+<tr><td><code>AD_ReportView_ID</code></td><td><a href="AD_ReportView.html"><code>AD_ReportView</code></a></td><td>AD_ReportView_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Workflow_ID</code></td><td><a href="AD_Workflow.html"><code>AD_Workflow</code></a></td><td>AD_Workflow_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PP_Order_Node.html"><code>PP_Order_Node</code></a>, <a href="AD_Process_Access.html"><code>AD_Process_Access</code></a>, <a href="AD_Issue.html"><code>AD_Issue</code></a>, <a href="AD_Preference.html"><code>AD_Preference</code></a>, <a href="AD_Archive.html"><code>AD_Archive</code></a>, <a href="AD_Scheduler.html"><code>AD_Scheduler</code></a>, <a href="AD_Column.html"><code>AD_Column</code></a>, <a href="AD_Tab.html"><code>AD_Tab</code></a>, <a href="AD_Menu.html"><code>AD_Menu</code></a>, <a href="AD_Process_Para.html"><code>AD_Process_Para</code></a>, <a href="AD_PInstance.html"><code>AD_PInstance</code></a>, <a href="AD_WF_Node.html"><code>AD_WF_Node</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/18-sozluk.md#ad_process">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AD_Process.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

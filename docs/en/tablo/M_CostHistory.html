@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_CostHistory table: Cost change history | iDempiere</title>
+<meta name="description" content="iDempiere table M_CostHistory: Cost change history. Descriptions and types of its 17 fields: M_CostHistory_ID, BackDateProcessedOn, DateAcct, IsBackDate, M_AttributeSetInstance_ID, M_CostDetail_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_CostHistory.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_CostHistory.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_CostHistory.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_CostHistory", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_CostHistory.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m9">Cost</a></nav>
+<h1><code>M_CostHistory</code> table</h1>
+<p>Cost change history. Part of the Cost module in the iDempiere database.</p>
+<p>Primary key: <code>M_CostHistory_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>M_CostHistory_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>BackDateProcessedOn</code></td><td>Back-Date Processed On</td><td>timestamp</td></tr>
+<tr><td><code>DateAcct</code></td><td>Account Date</td><td>timestamp</td></tr>
+<tr><td><code>IsBackDate</code></td><td>Back-Date</td><td>char (1)</td></tr>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td>Attribute Set Instance</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostDetail_ID</code></td><td>Cost Detail</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostElement_ID</code></td><td>Cost Element</td><td>numeric (10)</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td>Cost Type</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Product</td><td>numeric (10)</td></tr>
+<tr><td><code>NewCAmt</code></td><td>New Accumulated Amt</td><td>numeric</td></tr>
+<tr><td><code>NewCQty</code></td><td>New Accumulated Qty</td><td>numeric</td></tr>
+<tr><td><code>NewCostPrice</code></td><td>New Cost Price</td><td>numeric</td></tr>
+<tr><td><code>NewQty</code></td><td>New Current Quantity</td><td>numeric</td></tr>
+<tr><td><code>OldCAmt</code></td><td>Old Accumulated Amt</td><td>numeric</td></tr>
+<tr><td><code>OldCQty</code></td><td>Old Accumulated Qty</td><td>numeric</td></tr>
+<tr><td><code>OldCostPrice</code></td><td>Old Current Cost Price</td><td>numeric</td></tr>
+<tr><td><code>OldQty</code></td><td>Old Current Quantity</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>M_AttributeSetInstance_ID</code></td><td><a href="M_AttributeSetInstance.html"><code>M_AttributeSetInstance</code></a></td><td>matches M_AttributeSetInstance_ID</td></tr>
+<tr><td><code>M_CostDetail_ID</code></td><td><a href="M_CostDetail.html"><code>M_CostDetail</code></a></td><td>matches M_CostDetail_ID</td></tr>
+<tr><td><code>M_CostElement_ID</code></td><td><a href="M_CostElement.html"><code>M_CostElement</code></a></td><td>matches M_CostElement_ID</td></tr>
+<tr><td><code>M_CostType_ID</code></td><td><a href="M_CostType.html"><code>M_CostType</code></a></td><td>matches M_CostType_ID</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>matches M_Product_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/10-maliyet.md#m_costhistory">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/M_CostHistory.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

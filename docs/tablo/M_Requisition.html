@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M_Requisition tablosu: Satınalma talepleri | iDempiere</title>
+<meta name="description" content="iDempiere M_Requisition tablosu: Satınalma talepleri. 18 alanın Türkçe açıklaması ve tipi: M_Requisition_ID, AD_User_ID, C_DocType_ID, DateDoc, DateRequired, Description.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Requisition.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Requisition.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/M_Requisition.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "M_Requisition", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/M_Requisition.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satınalma ve Teklif İsteği</a></nav>
+<h1><code>M_Requisition</code> tablosu</h1>
+<p>Satınalma talepleri. iDempiere veritabanında, Satınalma ve Teklif İsteği modülünde yer alır.</p>
+<p>Birincil anahtar: <code>M_Requisition_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>M_Requisition_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>Kullanıcı veya ilgili kişi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td>Belge tipi</td><td>numeric (10)</td></tr>
+<tr><td><code>DateDoc</code></td><td>Belge tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DateRequired</code></td><td>Gereken tarih</td><td>timestamp</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>varchar</td></tr>
+<tr><td><code>DocAction</code></td><td>Yapılacak belge işlemi (<code>AP</code> onayla, <code>CL</code> kapat, <code>CO</code> tamamla, <code>IN</code> geçersiz kıl, <code>PO</code> muhasebeleştir, <code>PR</code> hazırla, <code>RA</code> yeni tarihle ters çevir, <code>RC</code> aynı tarihle ters çevir, <code>RE</code> yeniden aç, <code>RJ</code> reddet, <code>VO</code> iptal et, <code>WC</code> tamamlanmayı bekle, <code>XL</code> kilidi aç)</td><td>varchar</td></tr>
+<tr><td><code>DocStatus</code></td><td>Belge durumu (<code>??</code> bilinmiyor, <code>AP</code> onaylandı, <code>CL</code> kapandı, <code>CO</code> tamamlandı, <code>DR</code> taslak, <code>IN</code> geçersiz, <code>IP</code> işlemde, <code>NA</code> onaylanmadı, <code>RE</code> ters çevrildi, <code>VO</code> iptal edildi, <code>WC</code> onay bekliyor, <code>WP</code> ödeme bekliyor)</td><td>varchar</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>Help</code></td><td>Yardım metni</td><td>varchar</td></tr>
+<tr><td><code>IsApproved</code></td><td>Onaylandı mı?</td><td>char (1)</td></tr>
+<tr><td><code>M_PriceList_ID</code></td><td>Fiyat listesi</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td>Depo</td><td>numeric (10)</td></tr>
+<tr><td><code>Posted</code></td><td>Muhasebeleşti mi?</td><td>char (1)</td></tr>
+<tr><td><code>PriorityRule</code></td><td>Öncelik (<code>1</code> acil, <code>3</code> yüksek, <code>5</code> orta, <code>7</code> düşük, <code>9</code> önemsiz)</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>ProcessedOn</code></td><td>İşlenme zamanı</td><td>numeric</td></tr>
+<tr><td><code>TotalLines</code></td><td>Satır toplamı</td><td>numeric</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>C_DocType_ID</code></td><td><a href="C_DocType.html"><code>C_DocType</code></a></td><td>C_DocType_ID ile eşleşir</td></tr>
+<tr><td><code>M_PriceList_ID</code></td><td><a href="M_PriceList.html"><code>M_PriceList</code></a></td><td>M_PriceList_ID ile eşleşir</td></tr>
+<tr><td><code>M_Warehouse_ID</code></td><td><a href="M_Warehouse.html"><code>M_Warehouse</code></a></td><td>M_Warehouse_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="M_RequisitionLine.html"><code>M_RequisitionLine</code></a>, <a href="PP_MRP.html"><code>PP_MRP</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/06-satinalma.md#m_requisition">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/M_Requisition.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

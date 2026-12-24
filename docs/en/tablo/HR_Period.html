@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR_Period table: Payroll periods | iDempiere</title>
+<meta name="description" content="iDempiere table HR_Period: Payroll periods. Descriptions and types of its 14 fields: HR_Period_ID, C_Period_ID, C_Year_ID, DateAcct, Description, EndDate.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/HR_Period.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/HR_Period.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/HR_Period.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Table Guide", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HR_Period", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/HR_Period.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Table Guide</a> / <a href="../tablolar.html#m14">Human Resources and Payroll</a></nav>
+<h1><code>HR_Period</code> table</h1>
+<p>Payroll periods. Part of the Human Resources and Payroll module in the iDempiere database.</p>
+<p>Primary key: <code>HR_Period_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>HR_Period_ID</code></td><td>Record number (primary key)</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Period_ID</code></td><td>Period</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Year_ID</code></td><td>Year</td><td>numeric (10)</td></tr>
+<tr><td><code>DateAcct</code></td><td>Account Date</td><td>timestamp</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>EndDate</code></td><td>End Date</td><td>timestamp</td></tr>
+<tr><td><code>HR_Payroll_ID</code></td><td>Payroll</td><td>numeric (10)</td></tr>
+<tr><td><code>HR_Year_ID</code></td><td>Payroll Year</td><td>numeric (10)</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>varchar</td></tr>
+<tr><td><code>PeriodAction</code></td><td>Period Action</td><td>varchar</td></tr>
+<tr><td><code>PeriodNo</code></td><td>Period No</td><td>numeric (10)</td></tr>
+<tr><td><code>PeriodStatus</code></td><td>Period Status</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>Processed</td><td>char (1)</td></tr>
+<tr><td><code>StartDate</code></td><td>Start Date</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>C_Period_ID</code></td><td><a href="C_Period.html"><code>C_Period</code></a></td><td>matches C_Period_ID</td></tr>
+<tr><td><code>C_Year_ID</code></td><td><a href="C_Year.html"><code>C_Year</code></a></td><td>matches C_Year_ID</td></tr>
+<tr><td><code>HR_Payroll_ID</code></td><td><a href="HR_Payroll.html"><code>HR_Payroll</code></a></td><td>matches HR_Payroll_ID</td></tr>
+<tr><td><code>HR_Year_ID</code></td><td><a href="HR_Year.html"><code>HR_Year</code></a></td><td>matches HR_Year_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="HR_Process.html"><code>HR_Process</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/en/modules/15-ik.md#hr_period">Open on GitHub</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the source code of iDempiere version 13. Tables vary by version and installed plug-ins. Not official iDempiere documentation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HR_Period.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

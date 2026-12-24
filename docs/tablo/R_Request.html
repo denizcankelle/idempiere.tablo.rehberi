@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R_Request tablosu: Talepler (destek, görev, şikâyet) | iDempiere</title>
+<meta name="description" content="iDempiere R_Request tablosu: Talepler (destek, görev, şikâyet). 56 alanın Türkçe açıklaması ve tipi: R_Request_ID, AD_Role_ID, AD_Table_ID, AD_User_ID, A_Asset_ID, C_Activity_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/R_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/R_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablo/R_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "iDempiere Tablo Rehberi", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "R_Request", "item": "https://denizcankelle.github.io/idempiere.tablo.rehberi/tablo/R_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">iDempiere Tablo Rehberi</a> / <a href="../tablolar.html#m13">Talep ve İletişim</a></nav>
+<h1><code>R_Request</code> tablosu</h1>
+<p>Talepler (destek, görev, şikâyet). iDempiere veritabanında, Talep ve İletişim modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>R_Request_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>R_Request_ID</code></td><td>Kaydın numarası (birincil anahtar)</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Role_ID</code></td><td>Rol</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_Table_ID</code></td><td>Tablo</td><td>numeric (10)</td></tr>
+<tr><td><code>AD_User_ID</code></td><td>Kullanıcı veya ilgili kişi</td><td>numeric (10)</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td>Duran varlık</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td>Faaliyet (masraf) merkezi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td>Cari</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td>Kampanya</td><td>numeric (10)</td></tr>
+<tr><td><code>C_CostCenter_ID</code></td><td>Maliyet merkezi</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Department_ID</code></td><td>Departman</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td>Fatura</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Order_ID</code></td><td>Sipariş</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Payment_ID</code></td><td>Ödeme veya tahsilat</td><td>numeric (10)</td></tr>
+<tr><td><code>C_Project_ID</code></td><td>Proje</td><td>numeric (10)</td></tr>
+<tr><td><code>CloseDate</code></td><td>Kapanış tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ConfidentialType</code></td><td>Gizlilik (<code>A</code> herkese açık, <code>C</code> cariye özel, <code>I</code> şirket içi, <code>P</code> kişiye özel)</td><td>varchar</td></tr>
+<tr><td><code>DateCompletePlan</code></td><td>Planlanan bitiş</td><td>timestamp</td></tr>
+<tr><td><code>DateLastAction</code></td><td>Son işlem tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DateNextAction</code></td><td>Sonraki işlem tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DateStartPlan</code></td><td>Planlanan başlangıç</td><td>timestamp</td></tr>
+<tr><td><code>DocumentNo</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>DueType</code></td><td>Vade durumu (<code>3</code> vadesi geçti, <code>5</code> vadesi geldi, <code>7</code> planlandı)</td><td>varchar</td></tr>
+<tr><td><code>EndTime</code></td><td>Bitiş zamanı</td><td>timestamp</td></tr>
+<tr><td><code>IsEscalated</code></td><td>Üst yöneticiye iletildi mi?</td><td>char (1)</td></tr>
+<tr><td><code>IsInvoiced</code></td><td>Faturalandı mı?</td><td>char (1)</td></tr>
+<tr><td><code>IsSelfService</code></td><td>Self servis mi?</td><td>char (1)</td></tr>
+<tr><td><code>LastResult</code></td><td>Son sonuç</td><td>varchar</td></tr>
+<tr><td><code>M_ChangeRequest_ID</code></td><td>Değişiklik isteği</td><td>numeric (10)</td></tr>
+<tr><td><code>M_FixChangeNotice_ID</code></td><td>Düzeltildiği değişiklik</td><td>numeric (10)</td></tr>
+<tr><td><code>M_InOut_ID</code></td><td>Sevkiyat veya mal kabul</td><td>numeric (10)</td></tr>
+<tr><td><code>M_ProductSpent_ID</code></td><td>Kullanılan ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>M_Product_ID</code></td><td>Ürün</td><td>numeric (10)</td></tr>
+<tr><td><code>M_RMA_ID</code></td><td>İade yetkisi</td><td>numeric (10)</td></tr>
+<tr><td><code>NextAction</code></td><td>Sonraki işlem (<code>F</code> takip et, <code>N</code> yok)</td><td>varchar</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik (<code>1</code> acil, <code>3</code> yüksek, <code>5</code> orta, <code>7</code> düşük, <code>9</code> önemsiz)</td><td>varchar</td></tr>
+<tr><td><code>PriorityUser</code></td><td>Kullanıcı önceliği (<code>1</code> acil, <code>3</code> yüksek, <code>5</code> orta, <code>7</code> düşük, <code>9</code> önemsiz)</td><td>varchar</td></tr>
+<tr><td><code>Processed</code></td><td>İşlendi mi?</td><td>char (1)</td></tr>
+<tr><td><code>QtyInvoiced</code></td><td>Faturalanan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyPlan</code></td><td>Planlanan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtySpent</code></td><td>Kullanılan miktar</td><td>numeric</td></tr>
+<tr><td><code>R_Category_ID</code></td><td>Kategori</td><td>numeric (10)</td></tr>
+<tr><td><code>R_Group_ID</code></td><td>Grup</td><td>numeric (10)</td></tr>
+<tr><td><code>R_MailText_ID</code></td><td>E-posta şablonu</td><td>numeric (10)</td></tr>
+<tr><td><code>R_RequestRelated_ID</code></td><td>İlişkili talep</td><td>numeric (10)</td></tr>
+<tr><td><code>R_RequestType_ID</code></td><td>Talep türü</td><td>numeric (10)</td></tr>
+<tr><td><code>R_Resolution_ID</code></td><td>Çözüm</td><td>numeric (10)</td></tr>
+<tr><td><code>R_StandardResponse_ID</code></td><td>Hazır cevap</td><td>numeric (10)</td></tr>
+<tr><td><code>R_Status_ID</code></td><td>Durum</td><td>numeric (10)</td></tr>
+<tr><td><code>Record_ID</code></td><td>Bağlı kaydın numarası</td><td>numeric (10)</td></tr>
+<tr><td><code>RequestAmt</code></td><td>Talep tutarı</td><td>numeric</td></tr>
+<tr><td><code>Result</code></td><td>Sonuç</td><td>varchar</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td>Satış temsilcisi</td><td>numeric (10)</td></tr>
+<tr><td><code>StartDate</code></td><td>Başlangıç tarihi</td><td>timestamp</td></tr>
+<tr><td><code>StartTime</code></td><td>Başlangıç zamanı</td><td>timestamp</td></tr>
+<tr><td><code>Summary</code></td><td>Özet</td><td>varchar</td></tr>
+<tr><td><code>TaskStatus</code></td><td>Görev durumu (<code>0</code> başlamadı, <code>2</code> başladı, <code>4</code> sürüyor, <code>6</code> iyi ilerliyor, <code>8</code> bitmek üzere, <code>9</code> bitiriliyor, <code>A</code> neredeyse bitti, <code>C</code> son düzeltmeler, <code>D</code> bitti)</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AD_Role_ID</code></td><td><a href="AD_Role.html"><code>AD_Role</code></a></td><td>AD_Role_ID ile eşleşir</td></tr>
+<tr><td><code>AD_Table_ID</code></td><td><a href="AD_Table.html"><code>AD_Table</code></a></td><td>AD_Table_ID ile eşleşir</td></tr>
+<tr><td><code>AD_User_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+<tr><td><code>A_Asset_ID</code></td><td><a href="A_Asset.html"><code>A_Asset</code></a></td><td>A_Asset_ID ile eşleşir</td></tr>
+<tr><td><code>C_Activity_ID</code></td><td><a href="C_Activity.html"><code>C_Activity</code></a></td><td>C_Activity_ID ile eşleşir</td></tr>
+<tr><td><code>C_BPartner_ID</code></td><td><a href="C_BPartner.html"><code>C_BPartner</code></a></td><td>C_BPartner_ID ile eşleşir</td></tr>
+<tr><td><code>C_Campaign_ID</code></td><td><a href="C_Campaign.html"><code>C_Campaign</code></a></td><td>C_Campaign_ID ile eşleşir</td></tr>
+<tr><td><code>C_CostCenter_ID</code></td><td><a href="C_CostCenter.html"><code>C_CostCenter</code></a></td><td>C_CostCenter_ID ile eşleşir</td></tr>
+<tr><td><code>C_Department_ID</code></td><td><a href="C_Department.html"><code>C_Department</code></a></td><td>C_Department_ID ile eşleşir</td></tr>
+<tr><td><code>C_Invoice_ID</code></td><td><a href="C_Invoice.html"><code>C_Invoice</code></a></td><td>C_Invoice_ID ile eşleşir</td></tr>
+<tr><td><code>C_Order_ID</code></td><td><a href="C_Order.html"><code>C_Order</code></a></td><td>C_Order_ID ile eşleşir</td></tr>
+<tr><td><code>C_Payment_ID</code></td><td><a href="C_Payment.html"><code>C_Payment</code></a></td><td>C_Payment_ID ile eşleşir</td></tr>
+<tr><td><code>C_Project_ID</code></td><td><a href="C_Project.html"><code>C_Project</code></a></td><td>C_Project_ID ile eşleşir</td></tr>
+<tr><td><code>M_ChangeRequest_ID</code></td><td><a href="M_ChangeRequest.html"><code>M_ChangeRequest</code></a></td><td>M_ChangeRequest_ID ile eşleşir</td></tr>
+<tr><td><code>M_FixChangeNotice_ID</code></td><td><a href="M_ChangeNotice.html"><code>M_ChangeNotice</code></a></td><td>M_ChangeNotice_ID ile eşleşir</td></tr>
+<tr><td><code>M_InOut_ID</code></td><td><a href="M_InOut.html"><code>M_InOut</code></a></td><td>M_InOut_ID ile eşleşir</td></tr>
+<tr><td><code>M_ProductSpent_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+<tr><td><code>M_Product_ID</code></td><td><a href="M_Product.html"><code>M_Product</code></a></td><td>M_Product_ID ile eşleşir</td></tr>
+<tr><td><code>M_RMA_ID</code></td><td><a href="M_RMA.html"><code>M_RMA</code></a></td><td>M_RMA_ID ile eşleşir</td></tr>
+<tr><td><code>R_Category_ID</code></td><td><a href="R_Category.html"><code>R_Category</code></a></td><td>R_Category_ID ile eşleşir</td></tr>
+<tr><td><code>R_Group_ID</code></td><td><a href="R_Group.html"><code>R_Group</code></a></td><td>R_Group_ID ile eşleşir</td></tr>
+<tr><td><code>R_MailText_ID</code></td><td><a href="R_MailText.html"><code>R_MailText</code></a></td><td>R_MailText_ID ile eşleşir</td></tr>
+<tr><td><code>R_RequestType_ID</code></td><td><a href="R_RequestType.html"><code>R_RequestType</code></a></td><td>R_RequestType_ID ile eşleşir</td></tr>
+<tr><td><code>R_Resolution_ID</code></td><td><a href="R_Resolution.html"><code>R_Resolution</code></a></td><td>R_Resolution_ID ile eşleşir</td></tr>
+<tr><td><code>R_StandardResponse_ID</code></td><td><a href="R_StandardResponse.html"><code>R_StandardResponse</code></a></td><td>R_StandardResponse_ID ile eşleşir</td></tr>
+<tr><td><code>R_Status_ID</code></td><td><a href="R_Status.html"><code>R_Status</code></a></td><td>R_Status_ID ile eşleşir</td></tr>
+<tr><td><code>SalesRep_ID</code></td><td><a href="AD_User.html"><code>AD_User</code></a></td><td>AD_User_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="R_RequestUpdate.html"><code>R_RequestUpdate</code></a>, <a href="R_RequestUpdates.html"><code>R_RequestUpdates</code></a>, <a href="R_RequestAction.html"><code>R_RequestAction</code></a>, <a href="AD_Issue.html"><code>AD_Issue</code></a></p>
+<p><a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/blob/main/moduller/14-talep.md#r_request">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>iDempiere sürüm 13 kaynak koduna göre hazırlandı. Tablolar sürüme ve yüklenen eklentilere göre değişir. iDempiere'in resmî dokümanı değildir.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/idempiere.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/R_Request.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
