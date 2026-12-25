@@ -391,7 +391,7 @@ Gümrük ürün kodları
 | `Description` | varchar |  | Açıklama |
 | `EntityType` | varchar |  | Kaydın sahibi olan modül |
 | `GuaranteeDays` | numeric | 10 | Garanti günü |
-| `IsGuaranteeDate` | char | 1 | Garanti veya son kullanma tarihi |
+| `IsGuaranteeDate` | char | 1 | Garanti veya son kullanma tarihi tutuluyor mu? |
 | `IsGuaranteeDateMandatory` | char | 1 | Garanti tarihi zorunlu mu? |
 | `IsInstanceAttribute` | char | 1 | Kayıt bazında mı? |
 | `IsLot` | char | 1 | Lot |

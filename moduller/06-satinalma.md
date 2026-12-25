@@ -186,8 +186,8 @@ Teklif isteği satırının miktarları
 | `BestResponseAmt` | numeric |  | En iyi teklif tutarı |
 | `C_RfQLine_ID` | numeric | 10 | Teklif isteği satırı |
 | `C_UOM_ID` | numeric | 10 | Ölçü birimi |
-| `IsOfferQty` | char | 1 | Teklif miktarı |
-| `IsPurchaseQty` | char | 1 | Alınacak miktar |
+| `IsOfferQty` | char | 1 | Teklif miktarı mı? |
+| `IsPurchaseQty` | char | 1 | Alınacak miktar mı? |
 | `Margin` | numeric |  | Marj yüzdesi |
 | `OfferAmt` | numeric |  | Teklif tutarı |
 | `Qty` | numeric |  | Miktar |

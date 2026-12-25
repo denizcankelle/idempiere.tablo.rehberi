@@ -35,8 +35,8 @@ English reference for the database of the open source iDempiere ERP (PostgreSQL,
 
 - [List of all tables](https://denizcankelle.github.io/idempiere.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, basic concepts and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): customer ageing, payables, stock, open orders, sales, trial balance, receipts, tax, production
-- [Table relations](guide/relations.md)
+- [Ready-made reports](reports/README.md): customer ageing, payables, stock, open orders, sales, trial balance, receipts, tax, production, minimum stock, shipments not invoiced, unallocated payments, requisitions, price list, expiry dates, statement
+- [Table relations](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/idempiere.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 - [Changelog](CHANGELOG.md)
