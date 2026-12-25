@@ -1,0 +1,13 @@
+[
+["idempiere-acik-satinalma-siparisleri", "iDempiere açık satınalma siparişleri SQL sorgusu", "iDempiere: open purchase orders SQL query", ["C_Order", "C_OrderLine", "C_BPartner", "M_Product"]],
+["idempiere-acik-siparisler", "iDempiere açık satış siparişleri SQL sorgusu", "iDempiere: open sales orders SQL query", ["C_Order", "C_OrderLine", "C_BPartner", "M_Product"]],
+["idempiere-aylik-satis", "iDempiere aylık satış SQL sorgusu", "iDempiere: monthly sales SQL query", ["C_Invoice", "C_DocType", "C_Currency"]],
+["idempiere-en-cok-satan-urunler", "iDempiere en çok satan ürünler SQL sorgusu", "iDempiere: best-selling products SQL query", ["C_InvoiceLine", "C_Invoice", "C_DocType", "M_Product"]],
+["idempiere-hareketsiz-stok", "iDempiere hareketsiz stok SQL sorgusu", "iDempiere: slow-moving stock SQL query", ["M_Product", "M_StorageOnHand", "M_Transaction"]],
+["idempiere-mizan", "iDempiere mizan SQL sorgusu", "iDempiere: trial balance SQL query", ["Fact_Acct", "C_ElementValue", "C_AcctSchema"]],
+["idempiere-musteri-acik-faturalari", "iDempiere ödenmemiş müşteri faturaları SQL sorgusu", "iDempiere: unpaid customer invoices SQL query", ["C_BPartner", "C_Currency", "C_Invoice", "C_DocType", "C_PaymentTerm", "C_AllocationLine", "C_AllocationHdr"]],
+["idempiere-satici-borclari", "iDempiere satıcı borçları SQL sorgusu", "iDempiere: vendor payables SQL query", ["C_Invoice", "C_DocType", "C_BPartner", "C_Currency", "C_AllocationLine", "C_AllocationHdr"]],
+["idempiere-stok-miktari", "iDempiere stok miktarı SQL sorgusu", "iDempiere: stock quantity SQL query", ["M_StorageOnHand", "M_Locator", "M_Warehouse", "M_Product"]],
+["idempiere-tahsilat-odeme", "iDempiere tahsilat ve ödeme özeti SQL sorgusu", "iDempiere: receipts and payments SQL query", ["C_Payment", "C_BankAccount", "C_Currency"]],
+["idempiere-vergi-ozeti", "iDempiere vergi özeti SQL sorgusu", "iDempiere: tax summary SQL query", ["C_InvoiceTax", "C_Invoice", "C_DocType", "C_Tax"]]
+]
