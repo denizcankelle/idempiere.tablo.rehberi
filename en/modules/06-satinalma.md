@@ -186,8 +186,8 @@ Quantities of an RfQ line
 | `BestResponseAmt` | numeric |  | Best Response Amount |
 | `C_RfQLine_ID` | numeric | 10 | RfQ Line |
 | `C_UOM_ID` | numeric | 10 | UOM |
-| `IsOfferQty` | char | 1 | Offer Quantity |
-| `IsPurchaseQty` | char | 1 | Purchase Quantity |
+| `IsOfferQty` | char | 1 | Is it an offer quantity? |
+| `IsPurchaseQty` | char | 1 | Is it a purchase quantity? |
 | `Margin` | numeric |  | Margin % |
 | `OfferAmt` | numeric |  | Offer Amount |
 | `Qty` | numeric |  | Quantity |

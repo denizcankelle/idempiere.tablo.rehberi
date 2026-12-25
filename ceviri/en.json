@@ -2102,5 +2102,8 @@
 "İş akışı olay geçmişi": "Workflow event history",
 "Geçen süre (milisaniye)": "Elapsed Time ms",
 "İş akışı sorumluları": "Workflow responsibles",
-"İş akışı işleyicileri": "Workflow processors"
+"İş akışı işleyicileri": "Workflow processors",
+"Teklif miktarı mı?": "Is it an offer quantity?",
+"Alınacak miktar mı?": "Is it a purchase quantity?",
+"Garanti veya son kullanma tarihi tutuluyor mu?": "Is a guarantee or expiry date kept?"
 }

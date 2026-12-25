@@ -16,6 +16,15 @@
 | [Tahsilat ve ödeme özeti](10-banka-hareketleri.sql) | Banka hesabı bazında tahsilat ve ödeme toplamı |
 | [Vergi özeti](11-vergi-ozeti.sql) | Satış ve alış faturalarında vergi oranına göre matrah ve vergi |
 | [Üretim özeti](12-uretim-fisleri.sql) | Ürün bazında tamamlanan üretim miktarı |
+| [Asgari stokun altındakiler](13-asgari-stok.sql) | İkmal tanımındaki en az miktarın altına düşen ürünler |
+| [Satış temsilcisi cirosu](14-satis-temsilcisi-cirosu.sql) | Faturadaki satış temsilcisi bazında net satış |
+| [Faturalanmamış sevkiyatlar](15-faturalanmamis-sevkiyatlar.sql) | Müşteriye çıkan ama faturalanmayan sevkiyat satırları |
+| [Eşleşmemiş ödemeler](16-eslesmemis-odemeler.sql) | Faturaya bağlanmamış tahsilat ve ödemeler |
+| [Bekleyen satınalma talepleri](17-bekleyen-satinalma-talepleri.sql) | Siparişe dönüşmemiş talep satırları |
+| [Satış fiyat listesi](18-satis-fiyat-listesi.sql) | Her satış listesinin geçerli sürümündeki fiyatlar |
+| [Son kullanma tarihi yaklaşanlar](19-son-kullanma-tarihi.sql) | Lot bazında son kullanma tarihi ve eldeki miktar |
+| [Tedarikçi bazında alış](20-tedarikci-bazinda-alis.sql) | Satıcı faturalarının tedarikçiye göre toplamı |
+| [Müşteri ekstresi](21-musteri-ekstresi.sql) | Faturalar ve tahsilatlar, yürüyen bakiyeyle |
 
 ## Çalıştırmadan önce
 

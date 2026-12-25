@@ -16,6 +16,15 @@
 | [Receipts and payments](10-banka-hareketleri.sql) | Receipts and payments by bank account |
 | [Tax summary](11-vergi-ozeti.sql) | Tax base and tax by rate on sales and purchase invoices |
 | [Production summary](12-uretim-fisleri.sql) | Completed production quantity by product |
+| [Items below minimum stock](13-asgari-stok.sql) | Products below the minimum level of the replenishment rule |
+| [Sales by sales representative](14-satis-temsilcisi-cirosu.sql) | Net sales by the representative on the invoice |
+| [Shipments not invoiced](15-faturalanmamis-sevkiyatlar.sql) | Shipment lines to customers without an invoice |
+| [Unallocated payments](16-eslesmemis-odemeler.sql) | Receipts and payments not matched to an invoice |
+| [Pending requisitions](17-bekleyen-satinalma-talepleri.sql) | Requisition lines not turned into an order |
+| [Sales price list](18-satis-fiyat-listesi.sql) | Prices in the current version of every sales price list |
+| [Stock close to expiry](19-son-kullanma-tarihi.sql) | Expiry date and quantity on hand by lot |
+| [Purchases by supplier](20-tedarikci-bazinda-alis.sql) | Total of vendor invoices by supplier |
+| [Customer statement](21-musteri-ekstresi.sql) | Invoices and receipts with a running balance |
 
 ## Before you run them
 

@@ -35,8 +35,8 @@ Açık kaynaklı iDempiere ERP programının veritabanı (PostgreSQL, Oracle) i�
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/idempiere.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, temel kavramlar ve kodlar](idempiere/tablolar.md)
-- [Hazır raporlar](idempiere/raporlar/README.md): müşteri yaşlandırma, satıcı borçları, stok, açık siparişler, satış, mizan, tahsilat, vergi, üretim
-- [Tablo ilişki şeması](idempiere/iliski-semasi.md)
+- [Hazır raporlar](idempiere/raporlar/README.md): müşteri yaşlandırma, satıcı borçları, stok, açık siparişler, satış, mizan, tahsilat, vergi, üretim, asgari stok, faturalanmamış sevkiyat, eşleşmemiş ödeme, talep, fiyat listesi, son kullanma, ekstre
+- [Tablo ilişki şeması](idempiere/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/idempiere.html))
 - [Sık yapılan hatalar](idempiere/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)

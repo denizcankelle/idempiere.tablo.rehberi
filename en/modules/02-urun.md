@@ -391,7 +391,7 @@ Attribute sets
 | `Description` | varchar |  | Description |
 | `EntityType` | varchar |  | Entity Type |
 | `GuaranteeDays` | numeric | 10 | Guarantee Days |
-| `IsGuaranteeDate` | char | 1 | Guarantee Date |
+| `IsGuaranteeDate` | char | 1 | Is a guarantee or expiry date kept? |
 | `IsGuaranteeDateMandatory` | char | 1 | Mandatory Guarantee Date |
 | `IsInstanceAttribute` | char | 1 | Instance Attribute |
 | `IsLot` | char | 1 | Lot |
