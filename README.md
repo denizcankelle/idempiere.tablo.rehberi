@@ -43,6 +43,8 @@ Açık kaynaklı iDempiere ERP programının veritabanı (PostgreSQL, Oracle) i�
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **Her tabloda bulunan alanlar:** `AD_Client_ID`, `AD_Org_ID`, `IsActive`, `Created`, `CreatedBy`, `Updated`, `UpdatedBy` ve `_UU` ile biten alan tablolara tek tek yazılmadı. Anlamları [Sık kullanılan tablolar](idempiere/tablolar.md) sayfasındadır.

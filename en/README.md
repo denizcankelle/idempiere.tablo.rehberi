@@ -43,6 +43,8 @@ English reference for the database of the open source iDempiere ERP (PostgreSQL,
 
 Search all programs together and compare their tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **Fields found in every table:** `AD_Client_ID`, `AD_Org_ID`, `IsActive`, `Created`, `CreatedBy`, `Updated`, `UpdatedBy` and the field ending in `_UU` are not repeated in each table. Their meanings are on the [Most used tables](guide/tables.md) page.
